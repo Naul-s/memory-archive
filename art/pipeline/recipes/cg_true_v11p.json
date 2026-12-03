@@ -1,0 +1,62 @@
+{
+ "round": "cg_true_v11p",
+ "seed": 11,
+ "out": "records/cg/v11/photo",
+ "arms": {
+  "p11_anima": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, pov, pov hands, summer festival, night, paper lanterns, laughing, blush, peace sign, arm hug, upper body. First-person point of view of a boy standing at a summer school festival at night, warm paper lanterns glowing above, a small camera on a tripod a few steps ahead with its red self-timer light. Only the boy's own arms in white short sleeves are visible at the bottom of the picture; his face is never shown. On the left, Yeoreum: warm chestnut brown hair in a high ponytail with an orange scrunchie, amber brown eyes, wearing a white short-sleeved school shirt with a dark red ribbon, hugs his left arm tightly with both arms, laughing with a blush and making a peace sign toward the camera ahead. In the center right, Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid, round blue eyes, wearing a cream short-sleeved knit top and a light blue skirt, stands close in front and pulls down on his right sleeve, smiling shyly at the viewer. On the right behind her, Gaeul: long soft pale lavender-grey hair, long side bangs covering her right eye, one loose braid over her left shoulder, sleepy half-closed eyes, wearing a loose light grey short-sleeved knit top, rests one hand on his right shoulder and smiles softly at the viewer. All three faces fully in the picture. Clean anime lineart, flat two-tone cel shading.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, fused fingers, nsfw, glasses, realistic, 3d, boy's face, cropped head, star-shaped pupils, x hair ornament, 4girls"
+  },
+  "p11_wai": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, pov hands, summer festival, night, paper lanterns, tripod camera, arm hug, holding another's sleeve, hand on another's shoulder, girl on left: brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, white shirt, short sleeves, red neck ribbon, laughing, peace sign, hugging viewer's arm, girl in center: black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, cream sweater, short sleeves, light blue skirt, shy smile, girl on right: light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, grey sweater, gentle smile, blush, looking at viewer, upper body, shiny hair, soft shading, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, extra arms, fused fingers, text, watermark, signature, chibi, loli, child, glasses, 4girls, 1boy, male face, (star-shaped pupils:1.2), x hair ornament"
+  }
+ }
+}

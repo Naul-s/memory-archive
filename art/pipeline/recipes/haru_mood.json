@@ -1,0 +1,192 @@
+{
+  "round": "haru_mood",
+  "seed": 11,
+  "out": "records/haru_ref/mood",
+  "arms": {
+    "d1_galge": {
+      "model": "wai",
+      "wh": [
+        832,
+        1216
+      ],
+      "steps": 28,
+      "cfg": 6.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal",
+      "seeds": [
+        11,
+        22
+      ],
+      "loras": [
+        [
+          "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+          0.6,
+          0.6
+        ]
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.4,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      },
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, light smile, closed mouth, blush, sparkling eyes, shiny hair, game cg, official art, cowboy shot, standing, three-quarter view, looking at viewer, soft shading, detailed eyes, simple background, white background",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook"
+    },
+    "d2_modern": {
+      "model": "wai",
+      "wh": [
+        832,
+        1216
+      ],
+      "steps": 28,
+      "cfg": 6.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal",
+      "seeds": [
+        11,
+        22
+      ],
+      "loras": [
+        [
+          "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+          0.6,
+          0.6
+        ]
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.4,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      },
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, expressionless, closed mouth, official art, vivid colors, colorful, cel shading, clean lineart, high contrast, cowboy shot, standing, three-quarter view, looking at viewer, simple background, grey background",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook"
+    },
+    "d3_lightnovel": {
+      "model": "wai",
+      "wh": [
+        832,
+        1216
+      ],
+      "steps": 28,
+      "cfg": 6.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal",
+      "seeds": [
+        11,
+        22
+      ],
+      "loras": [
+        [
+          "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+          0.6,
+          0.6
+        ]
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.4,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      },
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, expressionless, closed mouth, looking at viewer, upper body, three-quarter view, classroom, window, evening, sunset, backlighting, light particles, lens flare, depth of field, pastel colors, soft lighting, atmospheric, emotional",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook"
+    },
+    "d4_pixel": {
+      "model": "wai",
+      "wh": [
+        832,
+        1216
+      ],
+      "steps": 28,
+      "cfg": 6.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal",
+      "seeds": [
+        11,
+        22
+      ],
+      "loras": [
+        [
+          "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+          0.6,
+          0.6
+        ]
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.4,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      },
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, expressionless, closed mouth, pixel art, cowboy shot, standing, three-quarter view, looking at viewer, simple background, limited palette",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook, smooth, gradient"
+    },
+    "d5_watercolor": {
+      "model": "wai",
+      "wh": [
+        832,
+        1216
+      ],
+      "steps": 28,
+      "cfg": 6.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal",
+      "seeds": [
+        11,
+        22
+      ],
+      "loras": [
+        [
+          "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+          0.6,
+          0.6
+        ]
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.4,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      },
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, expressionless, closed mouth, watercolor (medium), traditional media, soft colors, cherry blossoms, petals, wind, upper body, three-quarter view, looking at viewer, white background",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook"
+    },
+    "d6_anime_tv": {
+      "model": "anima",
+      "wh": [
+        1024,
+        1344
+      ],
+      "steps": 35,
+      "cfg": 4.5,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "seeds": [
+        11,
+        22
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.33,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      },
+      "pos": "masterpiece, best quality, safe, highres, newest, year 2025, anime screenshot, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, expressionless, closed mouth, cowboy shot, standing, looking at viewer, school hallway, window, spring, daylight. A still frame from a high-budget TV anime: a quiet Japanese exchange student stands in a school hallway, body turned slightly, looking back at the viewer with a calm unreadable face. One thin braid falls beside her right cheek, tied with a tiny pale blue band, and she hugs a faded light-blue notebook. Clean cel animation colors and crisp lines, soft spring sunlight from the windows.",
+      "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, nsfw, blue hair, twin braids, thick braid, glasses"
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+ "round": "cg_true_v12f",
+ "seed": 11,
+ "out": "records/cg/v12/faces",
+ "arms": {
+  "f_yeo_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12_photo.png",
+   "init_denoise": 0.55,
+   "mask": "cgv12_mask_yeo.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, paper lanterns, brown hair, chestnut hair, high ponytail, orange scrunchie, swept bangs, hairclip, brown eyes, thick eyebrows, round face, laughing, open mouth smile, light blush, cheerful, sporty, white shirt, red neck ribbon, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, gyaru, makeup, eyeliner, eyeshadow, lipstick, tan, dark skin, mature female, (star-shaped pupils:1.2), x hair ornament"
+  },
+  "f_yeo_65": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12_photo.png",
+   "init_denoise": 0.65,
+   "mask": "cgv12_mask_yeo.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, paper lanterns, brown hair, chestnut hair, high ponytail, orange scrunchie, swept bangs, hairclip, brown eyes, thick eyebrows, round face, laughing, open mouth smile, light blush, cheerful, sporty, white shirt, red neck ribbon, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, gyaru, makeup, eyeliner, eyeshadow, lipstick, tan, dark skin, mature female, (star-shaped pupils:1.2), x hair ornament"
+  },
+  "f_haru_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12_photo.png",
+   "init_denoise": 0.55,
+   "mask": "cgv12_mask_haru.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, paper lanterns, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, blue eyes, tareme, round eyes, gentle smile, closed mouth, blush, cute, youthful, cream sweater, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, gyaru, makeup, eyeliner, eyeshadow, lipstick, tan, dark skin, mature female, (star-shaped pupils:1.2), teeth, open mouth, brown eyes"
+  },
+  "f_haru_65": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12_photo.png",
+   "init_denoise": 0.65,
+   "mask": "cgv12_mask_haru.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, paper lanterns, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, blue eyes, tareme, round eyes, gentle smile, closed mouth, blush, cute, youthful, cream sweater, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, gyaru, makeup, eyeliner, eyeshadow, lipstick, tan, dark skin, mature female, (star-shaped pupils:1.2), teeth, open mouth, brown eyes"
+  },
+  "f_gae_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12_photo.png",
+   "init_denoise": 0.55,
+   "mask": "cgv12_mask_gae.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, paper lanterns, light purple hair, grey hair, long hair, swept bangs, hair over one eye, half-closed eyes, sleepy eyes, purple eyes, mole under eye, light smile, closed mouth, blush, calm, grey sweater, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, gyaru, makeup, eyeliner, eyeshadow, lipstick, tan, dark skin, mature female, (star-shaped pupils:1.2), open mouth, blue eyes"
+  },
+  "f_gae_65": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12_photo.png",
+   "init_denoise": 0.65,
+   "mask": "cgv12_mask_gae.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, paper lanterns, light purple hair, grey hair, long hair, swept bangs, hair over one eye, half-closed eyes, sleepy eyes, purple eyes, mole under eye, light smile, closed mouth, blush, calm, grey sweater, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, gyaru, makeup, eyeliner, eyeshadow, lipstick, tan, dark skin, mature female, (star-shaped pupils:1.2), open mouth, blue eyes"
+  }
+ }
+}

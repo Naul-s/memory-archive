@@ -1,0 +1,97 @@
+{
+ "round": "cg_true_v9",
+ "seed": 11,
+ "out": "records/cg/v9",
+ "arms": {
+  "a_together": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, night, lost and found room, fluorescent light, counter, leaning forward, determined, upper body, looking at viewer. At night in a small lost-and-found room of an old school, lit by a single fluorescent lamp, with wooden shelves of cardboard boxes behind. In the center, Yeoreum: warm chestnut brown hair in a high ponytail tied with an orange scrunchie, side-swept bangs, amber brown eyes, thick eyebrows, cheerful face, wearing a white short-sleeved school shirt, leans forward over a wooden reception counter toward the viewer with a determined, slightly teary face, pressing an old photograph flat on the counter with her right palm. Three paper forms lie on the counter. Standing just behind her on the left, Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her left cheek, round blue eyes, in a white short-sleeved sailor uniform with a navy collar and a light blue neckerchief, looks at her in surprise. Standing just behind her on the right, Gaeul: long soft pale lavender hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed lavender eyes, no hairclip, in a cream cardigan with a yellow ribbon, looks down at the photograph calmly. Clean anime lineart, flat two-tone cel shading, plain eyes without any symbols.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame, star-shaped pupils, symbol-shaped pupils, x hair ornament, emphasis lines"
+  },
+  "a_photo": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, 1boy, group photo, summer festival, evening, paper lanterns, festival banner, laughing, blush, peace sign, cowboy shot, looking at viewer. A group photo taken by a camera on a tripod at a school summer festival in the evening, in front of a blank hand-made cloth banner hung between poles, with paper lanterns glowing. A tall boy in a plain white short-sleeved shirt stands in the middle; he is so tall that his head is cut off by the top edge of the picture, only his shoulders, chest and hands are visible. Three girls crowd around him and laugh at the camera: on the left, Yeoreum: warm chestnut brown hair in a high ponytail tied with an orange scrunchie, side-swept bangs, amber brown eyes, thick eyebrows, cheerful face, in a white short-sleeved school shirt, hugging his arm and making a peace sign; in front of him in the center, Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her left cheek, round blue eyes, in a cream short-sleeved knit top and a light blue skirt, holding his sleeve and smiling with a blush; on the right, Gaeul: long soft pale lavender hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed lavender eyes, no hairclip, in a loose light grey knit top, resting her hand on his shoulder with a small shy smile. Clean anime lineart, flat two-tone cel shading, plain eyes without any symbols.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame, star-shaped pupils, symbol-shaped pupils, x hair ornament, emphasis lines, boy's face, boy's head, text, sign, kanji"
+  },
+  "w9_wake_22": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgv8_wake_22.png",
+   "init_denoise": 0.38,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, from below, three girls leaning over viewer, looking down at viewer, girl on left: girl with light purple hair, hair over one eye, single braid over shoulder, half-closed eyes, cream cardigan, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, blue eyes, serafuku, girl on right: girl with brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, white track jacket, tears of joy, smile, blush, hospital ceiling, morning light, anime coloring, cel shading, clean lineart",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, glossy, dark skin, 1boy, (star-shaped pupils:1.3), (symbol-shaped pupils:1.3), (sparkling eyes:1.2), +_+, heart-shaped pupils, (x hair ornament:1.2), (hairclip:1.1), emphasis lines, trembling, motion lines, squiggle, (purple eyes:0.8)"
+  },
+  "w9_name_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgv8_name_55.png",
+   "init_denoise": 0.38,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, night, snow, three girls, duffel coat, girl on left: girl with brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, orange scarf, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, blue eyes, white scarf, own hands together, girl on right: girl with light purple hair, hair over one eye, single braid over shoulder, half-closed eyes, lavender scarf, crying, tears, smile, blush, window, snowing, anime coloring, cel shading, clean lineart",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, glossy, dark skin, 1boy, (star-shaped pupils:1.3), (symbol-shaped pupils:1.3), (sparkling eyes:1.2), +_+, heart-shaped pupils, (x hair ornament:1.2), (hairclip:1.1), emphasis lines, trembling, motion lines, squiggle, (purple eyes:0.8)"
+  }
+ }
+}

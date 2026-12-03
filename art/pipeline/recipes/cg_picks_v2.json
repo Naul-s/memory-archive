@@ -1,0 +1,146 @@
+{
+ "bad_spring_hall": {
+  "choice": "a",
+  "note": ""
+ },
+ "gaeul_blackout_hand": {
+  "choice": "redo",
+  "note": ""
+ },
+ "gaeul_bookmark_window": {
+  "choice": "b",
+  "note": ""
+ },
+ "gaeul_first_page": {
+  "choice": "a",
+  "note": ""
+ },
+ "gaeul_first_page_wake": {
+  "choice": "a",
+  "note": ""
+ },
+ "gaeul_stairs_two": {
+  "choice": "a",
+  "note": ""
+ },
+ "gaeul_station_kiss": {
+  "choice": "b",
+  "note": ""
+ },
+ "gaeul_train_page": {
+  "choice": "a",
+  "note": ""
+ },
+ "gaeul_ward_door": {
+  "choice": "b",
+  "note": ""
+ },
+ "haru_after": {
+  "choice": "b",
+  "note": ""
+ },
+ "haru_after_kiss": {
+  "choice": "",
+  "note": "옆에서 키스하는 모습으로 그리는게 좀더 나을듯 싶음"
+ },
+ "haru_cranes": {
+  "choice": "b",
+  "note": ""
+ },
+ "haru_lastnight": {
+  "choice": "redo",
+  "note": ""
+ },
+ "haru_morning_ward": {
+  "choice": "b",
+  "note": ""
+ },
+ "haru_sea_cry": {
+  "choice": "b",
+  "note": ""
+ },
+ "haru_ward_door": {
+  "choice": "redo",
+  "note": "화면 쳐다보는게 어색함 병실 문을 쳐다보던지 하는게 좀더 자연스러울듯함"
+ },
+ "ledger_nextline": {
+  "choice": "redo",
+  "note": ""
+ },
+ "spring_hall_back": {
+  "choice": "a",
+  "note": ""
+ },
+ "title_a": {
+  "choice": "redo",
+  "note": ""
+ },
+ "title_b": {
+  "choice": "redo",
+  "note": "셋이 책상에 나란히 앉아서 화면 (주인공)을 쳐다보는 느낌도 괜찮을것 같습니다."
+ },
+ "true_confess": {
+  "choice": "redo",
+  "note": ""
+ },
+ "true_name": {
+  "choice": "redo",
+  "note": ""
+ },
+ "true_photo": {
+  "choice": "redo",
+  "note": ""
+ },
+ "true_together": {
+  "choice": "redo",
+  "note": ""
+ },
+ "true_wake": {
+  "choice": "redo",
+  "note": ""
+ },
+ "true_ward": {
+  "choice": "redo",
+  "note": ""
+ },
+ "ward_window_bobbypin": {
+  "choice": "redo",
+  "note": ""
+ },
+ "ward_window_crane": {
+  "choice": "redo",
+  "note": "침대 위에 있는것보다 침대 옆 책상에 종이학이 놓여있는게 더 좋을듯 싶음"
+ },
+ "ward_window_flowers": {
+  "choice": "a",
+  "note": ""
+ },
+ "yeoreum_after_kiss": {
+  "choice": "redo",
+  "note": ""
+ },
+ "yeoreum_after_notebook": {
+  "choice": "a",
+  "note": ""
+ },
+ "yeoreum_baton_hand": {
+  "choice": "redo",
+  "note": "남은 손에 바톤이 있으면 안되는데 그려져있음"
+ },
+ "yeoreum_first_here": {
+  "choice": "a",
+  "note": ""
+ },
+ "yeoreum_rain_track": {
+  "choice": "a",
+  "note": ""
+ },
+ "yeoreum_stairs_confess": {
+  "choice": "a",
+  "note": ""
+ },
+ "yeoreum_ward_door": {
+  "choice": "b",
+  "note": ""
+ }
+}

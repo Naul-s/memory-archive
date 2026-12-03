@@ -1,0 +1,445 @@
+{
+ "round": "cg_true_v6",
+ "seed": 11,
+ "out": "records/cg/v6/parts",
+ "arms": {
+  "wake_h": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, upper body, from below, leaning over viewer, looking down at viewer, tears of joy, smile, closed mouth, blush, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, (blue hair:1.2), multicolored hair, twin braids, thick braid, short hair, brown hair",
+   "desc": "진 루트 wake: h 따로"
+  },
+  "wake_y": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), school uniform, white shirt, collared shirt, dark red neck ribbon, open jacket, white track jacket, green stripes, green plaid skirt, pleated skirt, upper body, from below, leaning over viewer, looking down at viewer, tears of joy, big smile, blush, head tilt, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, braid, blonde hair, red hair, orange hair, dark skin, dark-skinned female",
+   "desc": "진 루트 wake: y 따로"
+  },
+  "wake_g": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, hair over one eye, half-closed eyes, sleepy eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, pleated skirt, upper body, from below, leaning over viewer, looking down at viewer, tears, gentle smile, closed mouth, blush, head tilt, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, hair spread out, hair flaps, twin braids, short hair, white hair, pink hair, blunt bangs, hairclip, hair ornament",
+   "desc": "진 루트 wake: g 따로"
+  },
+  "together_h": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, upper body, standing, holding paper with both hands, holding form in front of chest, serious, closed mouth, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, (blue hair:1.2), multicolored hair, twin braids, thick braid, short hair, brown hair",
+   "desc": "진 루트 together: h 따로"
+  },
+  "together_y": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), school uniform, white shirt, collared shirt, dark red neck ribbon, open jacket, white track jacket, green stripes, green plaid skirt, pleated skirt, upper body, standing, holding paper with both hands, holding form in front of chest, determined, open mouth, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, braid, blonde hair, red hair, orange hair, dark skin, dark-skinned female",
+   "desc": "진 루트 together: y 따로"
+  },
+  "together_g": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, hair over one eye, half-closed eyes, sleepy eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, pleated skirt, upper body, standing, holding paper with both hands, holding form in front of chest, calm, closed mouth, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, hair spread out, hair flaps, twin braids, short hair, white hair, pink hair, blunt bangs, hairclip, hair ornament",
+   "desc": "진 루트 together: g 따로"
+  },
+  "name_h": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, tareme, star-shaped pupils, sparkling eyes, navy duffel coat, white scarf, upper body, reaching toward viewer, outstretched hand, calling out, open mouth, tears, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, (blue hair:1.2), multicolored hair, twin braids, thick braid, short hair, brown hair",
+   "desc": "진 루트 name: h 따로"
+  },
+  "name_y": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), navy duffel coat, orange scarf, upper body, reaching toward viewer, outstretched hand, calling out, open mouth, tears, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, braid, blonde hair, red hair, orange hair, dark skin, dark-skinned female",
+   "desc": "진 루트 name: y 따로"
+  },
+  "name_g": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, hair over one eye, half-closed eyes, sleepy eyes, purple eyes, mole under eye, navy duffel coat, light purple scarf, sleeves past fingers, upper body, reaching toward viewer, outstretched hand, calling out, open mouth, tears, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, hair spread out, hair flaps, twin braids, short hair, white hair, pink hair, blunt bangs, hairclip, hair ornament",
+   "desc": "진 루트 name: g 따로"
+  },
+  "photo_h": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, short sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, cowboy shot, standing, hugging arm, leaning on someone, smile, open mouth, blush, looking at viewer, from side, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, (blue hair:1.2), multicolored hair, twin braids, thick braid, short hair, brown hair",
+   "desc": "진 루트 photo: h 따로"
+  },
+  "photo_y": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), school uniform, white shirt, short sleeves, collared shirt, dark red neck ribbon, green plaid skirt, pleated skirt, cowboy shot, standing, hugging arm, laughing, open mouth, closed eyes, blush, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, braid, blonde hair, red hair, orange hair, dark skin, dark-skinned female",
+   "desc": "진 루트 photo: y 따로"
+  },
+  "photo_g": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, hair over one eye, half-closed eyes, sleepy eyes, purple eyes, mole under eye, school uniform, cream cardigan, sleeves past fingers, yellow neck ribbon, white shirt, green plaid skirt, pleated skirt, cowboy shot, standing, hands near mouth, sleeves past fingers, laughing, closed eyes, blush, looking at viewer, shiny hair, game cg, official art, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, hair spread out, hair flaps, twin braids, short hair, white hair, pink hair, blunt bangs, hairclip, hair ornament",
+   "desc": "진 루트 photo: g 따로"
+  },
+  "photo_boy": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1boy, solo, original, from behind, back view, short dark brown hair, white shirt, short sleeves, black pants, cowboy shot, standing, arms slightly apart, simple background, grey background, game cg, official art",
+   "neg": "bad quality, worst quality, nsfw, lowres, text, watermark, face, looking at viewer, looking back, 1girl",
+   "desc": "진 사진: 그 (뒷모습)"
+  },
+  "bg_wake": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, no humans, anime coloring, cel shading, hospital room ceiling, view from below, from below, ceiling light, fluorescent light, white ceiling, curtain rail, morning light",
+   "neg": "bad quality, worst quality, nsfw, lowres, text, watermark, 1girl, 1boy, people, person",
+   "desc": "배경 wake"
+  },
+  "bg_together": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, no humans, anime coloring, cel shading, lost and found room, old school building, wooden shelves with cardboard boxes, wooden reception counter in foreground, evening, warm sunlight from window",
+   "neg": "bad quality, worst quality, nsfw, lowres, text, watermark, 1girl, 1boy, people, person",
+   "desc": "배경 together"
+  },
+  "bg_name": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, no humans, anime coloring, cel shading, lost and found room at night, old school building, wooden shelves, window, snow falling outside, moonlight, dark blue night",
+   "neg": "bad quality, worst quality, nsfw, lowres, text, watermark, 1girl, 1boy, people, person",
+   "desc": "배경 name"
+  },
+  "bg_photo": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, no humans, anime coloring, cel shading, summer festival at night, paper lanterns, festival stalls, crowd in distance, warm orange light, stone path",
+   "neg": "bad quality, worst quality, nsfw, lowres, text, watermark, 1girl, 1boy, people, person",
+   "desc": "배경 photo"
+  }
+ }
+}

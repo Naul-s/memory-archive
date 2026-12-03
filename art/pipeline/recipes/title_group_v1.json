@@ -1,0 +1,38 @@
+{
+ "round": "title_group_v1",
+ "seed": 11,
+ "out": "records/title/v5",
+ "arms": {
+  "group_40": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "title_group.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, girl on left: brown hair, high ponytail, orange scrunchie, hairclip, waving, open mouth, smile, white track jacket, dark red neck ribbon, girl in center: black hair, very long hair, hime cut, blunt bangs, single braid, grey eyes, blue eyes, star-shaped pupils, serafuku, light blue neckerchief, holding light blue notebook, gentle smile, girl on right: (light purple hair:1.2), lavender hair, purple eyes, single braid over shoulder, half-closed eyes, cream cardigan, sleeves past fingers, hands near chin, head tilt, smile, standing close together, upper body, looking at viewer, outdoors, school, red brick building, cherry blossoms, sunset, petals, warm rim light, official art, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, extra people, 1boy, gradient, soft shading, glossy, detailed hair strands, dark skin, (blue hair:1.2), red eyes, white hair, silver hair, (pink hair:1.1)",
+   "desc": "타이틀 4차: 밑그림을 WAI로 녹임 (0.40, 눈·머리색 고정)"
+  }
+ }
+}

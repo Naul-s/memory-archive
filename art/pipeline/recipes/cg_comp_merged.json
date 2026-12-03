@@ -1,0 +1,1022 @@
+{
+ "round": "cg_comp_merged",
+ "out": "records/cg_comp/merged",
+ "arms": {
+  "title_a": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, cat, orange tabby cat, standing in a row, gap in the middle, empty space, wide shot, from below, old school building, red brick, sunset, orange sky, cherry blossoms, petals, wind, looking at viewer, nostalgic",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, black cat",
+   "desc": "타이틀 A: 노을의 구관 앞, 세 사람과 보리, 가운데 한 자리가 비어 있음"
+  },
+  "title_b": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, cat, orange tabby cat sitting on counter, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, open ledger book on counter, empty chair behind counter, window, spring, sunlight, light rays, dust particles, cowboy shot, smile, peaceful",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls",
+   "desc": "타이틀 B: 보관함 안, 창으로 드는 봄볕, 접수대의 장부와 보리, 세 사람"
+  },
+  "haru_cranes": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, sitting at counter, unfolding paper crane, many paper cranes, origami cranes piled on counter, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, evening, warm lamp light, upper body, looking down, gentle smile",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, multiple girls, twins",
+   "desc": "하루 r2: 종이학 101마리를 펴는 하루"
+  },
+  "haru_sea_cry": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, crying, tears, standing on breakwater, concrete pier, autumn sea, sunset, wind, hair blowing, from side, wide shot, emotional",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "하루 r4: 가을 바다 방파제에서 우는 하루"
+  },
+  "haru_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, standing in front of door, hand on door handle, from behind, looking back over shoulder, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, tense, dim",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "하루 r7: 병실 문 앞에 선 하루 (세 루트 같은 구도)"
+  },
+  "haru_lastnight": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, school uniform, dark green blazer, dark red neck ribbon, green plaid skirt, sleeves slightly long, standing in doorway, holding keys, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, night, moonlight from window, dark room, looking at viewer, shy smile, full body",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "하루 r12: 마지막 밤, 한국 교복을 입고 보관함 문에 선 하루"
+  },
+  "haru_morning_ward": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo focus, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, school uniform, dark green blazer, dark red neck ribbon, green plaid skirt, sitting beside hospital bed, holding hands, pov, pov hands, first-person view, lying in bed, hospital room, hospital bed, white sheets, window, curtain, morning light, tears of joy, smile, close-up",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, red hair, streaked hair, colored inner hair",
+   "desc": "하루 H1: 병원의 아침, 침대 곁에서 손을 잡은 하루"
+  },
+  "haru_after": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, casual clothes, white blouse, light blue cardigan, standing in front of train station, japanese town, cherry blossoms, spring, waving, looking at viewer, smile, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "하루 H1 그 뒤: 1년 뒤 일본의 역 앞, 벚꽃"
+  },
+  "haru_after_kiss": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, star-shaped pupils, white blouse, light blue cardigan, girl facing viewer, on tiptoes, face partially hidden behind boy's head, hands on his shoulders, cherry blossoms, train station platform, spring, romantic, cowboy shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, male face, boy looking at viewer, profile, side view of boy",
+   "desc": "하루 H1 그 뒤 키스: 그의 뒷모습이 얼굴을 가림"
+  },
+  "ward_window_crane": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, no humans, still life, hospital room window sill, single paper crane, white origami crane, window, winter, soft light, curtain, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids",
+   "desc": "하루 노멀/배드: 병실 창틀의 종이학 한 마리 (사람 없음)"
+  },
+  "bad_spring_hall": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1boy, from behind, back of head, short dark brown hair, faceless male, school uniform, dark green blazer, solo, walking away, school hallway, new building, spring, cherry blossoms outside window, sunlight, long corridor, lonely, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids",
+   "desc": "공용 배드: 다시 온 봄, 신관 복도를 걸어가는 그의 뒷모습"
+  },
+  "ward_window_flowers": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, no humans, still life, hospital room window sill, small flower vase, white flowers, window, winter, soft light, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids",
+   "desc": "하루 배드: 병실 창가의 꽃"
+  },
+  "yeoreum_baton_hand": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, gym uniform, white t-shirt, track jacket tied around waist, running toward viewer, holding baton, outstretched arm, relay baton, red baton, pov, pov hands, first-person view, running track, sports festival, sunny, motion blur, dynamic angle, determined",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "여름 r2: 계주에서 바통을 내민 손 (그의 시점)"
+  },
+  "yeoreum_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, standing in front of door, hand on door, from behind, looking back over shoulder, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, tense, out of breath",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "여름 r7: 병실 문 앞의 반장"
+  },
+  "yeoreum_rain_track": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, gym uniform, white t-shirt, track jacket tied around waist, wet hair, wet clothes, standing on running track, heavy rain, overcast, crying, smiling, looking up, wide shot, emotional",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "여름 r8: 비 오는 트랙의 반장"
+  },
+  "yeoreum_stairs_confess": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, duffel coat, grey duffel coat, orange scarf, sleeves past fingers, standing on stairs, old school building stairs, night, dim light, from below, blush, tears, holding chest, confession",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "여름 r12: 같은 계단에서의 고백"
+  },
+  "yeoreum_first_here": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo focus, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, leaning on hospital bed, pov, pov hands, first-person view, lying in bed, hospital room, hospital bed, white sheets, window, curtain, morning light, out of breath, big smile, tears, close-up",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "여름 Y1: 이번엔 내가 먼저 왔어, 병실에 뛰어든 반장"
+  },
+  "yeoreum_after_notebook": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, holding open notebook, showing notebook to viewer, spiral notebook, running track, spring, cherry blossoms, grin, looking at viewer",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "여름 Y1 그 뒤: 봄의 트랙, 이름 외우기 노트 첫 장"
+  },
+  "yeoreum_after_kiss": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, brown hair, chestnut hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, brown eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, girl facing viewer, holding notebook up to hide faces, open notebook covering faces, ponytail swaying, running track, spring, cherry blossoms, romantic",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, male face, boy looking at viewer, profile, side view of boy",
+   "desc": "여름 Y1 그 뒤 키스: 노트가 두 사람의 얼굴을 가림"
+  },
+  "ward_window_bobbypin": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, no humans, still life, hospital room window sill, single black bobby pin, hairpin, window, winter, soft light, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids",
+   "desc": "여름 노멀/배드: 병실 창틀의 실핀"
+  },
+  "gaeul_blackout_hand": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo focus, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, library, bookshelves, blackout, dark, flashlight beam on floor, pov, pov hands, first-person view, reaching hand, holding hands, sleeves past fingers, close-up",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "가을 r4: 정전된 도서실, 소매 속 손이 내 손을 찾음"
+  },
+  "gaeul_bookmark_window": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, sitting by window, library, holding maple leaf bookmark, red maple leaf, autumn, autumn leaves outside, warm afternoon light, looking at viewer, slight smile, upper body",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "가을 r6: 가을 창가, 낙엽 책갈피"
+  },
+  "gaeul_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, standing in front of door, hand on door, from behind, looking back over shoulder, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, tense",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "가을 r7: 병실 문 앞의 선배"
+  },
+  "gaeul_stairs_two": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, duffel coat, grey duffel coat, light purple scarf, sleeves past fingers, climbing stairs together, girl holding boy's sleeve, indoors, old school building, wooden staircase, handrail, from below, from behind, winter, evening light through window, together",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, outdoors, snow, male face, boy looking at viewer, profile, side view of boy",
+   "desc": "가을 r12: 졸업식 전날, 처음으로 계단을 오르는 두 사람 (구관 실내 계단)"
+  },
+  "gaeul_first_page": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, writing in notebook, fountain pen, new notebook, first page, sitting at desk, graduation, flower corsage, winter morning light, gentle smile",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "가을 G1: 졸업식 날의 첫 장"
+  },
+  "gaeul_first_page_wake": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo focus, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, duffel coat, grey duffel coat, light purple scarf, sleeves past fingers, showing notebook to viewer, open notebook, pov, pov hands, first-person view, lying in bed, hospital room, hospital bed, white sheets, window, curtain, morning light, smile, tears",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "가을 G1: 깨어난 그에게 보여 주는 첫 장 (병실)"
+  },
+  "gaeul_station_kiss": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, casual clothes, cream cardigan, sleeves past fingers, girl facing viewer, covering mouth with sleeve, blush, train station platform, spring, cherry blossoms, romantic, cowboy shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, male face, boy looking at viewer, profile, side view of boy",
+   "desc": "가을 G1 그 뒤 키스: 봄의 기차역, 그는 등을 돌리고 소매가 입을 가림"
+  },
+  "gaeul_train_page": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1girl, solo, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, duffel coat, grey duffel coat, light purple scarf, sleeves past fingers, sitting in train, train interior, window, reading notebook, looking down, winter landscape outside, quiet, melancholic",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins",
+   "desc": "가을 노멀: 기차 안에서 수첩을 읽는 선배"
+  },
+  "spring_hall_back": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 1boy, from behind, back of head, short dark brown hair, faceless male, school uniform, dark green blazer, solo, standing in hallway, school hallway, spring, sunlight through windows, cherry blossoms, lonely, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids",
+   "desc": "가을 배드: 봄의 복도와 그의 뒷모습"
+  },
+  "ledger_nextline": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    101,
+    202
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, no humans, still life, open ledger book, handwriting, fountain pen, wooden desk, close-up, soft light, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids",
+   "desc": "가을 배드: 장부의 다음 줄 (사람 없음)"
+  },
+  "true_together": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, standing behind counter, three paper forms on counter, evening light, determined, looking at viewer, cowboy shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls",
+   "desc": "진 t1: 같이 찾자, 접수대에 모인 세 사람"
+  },
+  "true_ward": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, hospital room, standing beside hospital bed, white sheets, window, curtain, afternoon, sad, quiet, from behind, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls",
+   "desc": "진 t6: 병실의 세 사람"
+  },
+  "true_confess": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, night, desk lamp, sitting together at counter, writing on one sheet of paper, from above, emotional",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls",
+   "desc": "진 t7: 세 개의 고백, 한 장에 함께 적는 세 사람"
+  },
+  "true_name": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, duffel coats, scarves, different hairstyles, different hair colors, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, night, moonlight, snow outside window, calling out, open mouth, tears, reaching toward viewer, pov, pov hands, first-person view, emotional, light particles",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls",
+   "desc": "진 t10: 이름을 부르는 순간"
+  },
+  "true_wake": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, pov, pov hands, first-person view, from below, lying in bed, looking down at viewer, hospital ceiling, morning light, tears of joy, smile",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls",
+   "desc": "진 t11: 눈을 뜬 아침, 위에서 들여다보는 세 사람"
+  },
+  "true_photo": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    303,
+    404,
+    505
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, cinematic lighting, depth of field, anime coloring, cel shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, group photo, festival, summer evening, paper lanterns, girls pulling boy, girls hugging boy's arms, laughing, blush, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, male face, boy looking at viewer, profile, side view of boy, japanese text, sign, kanji",
+   "desc": "진 t12: 다시 찍은 사진, 그의 얼굴은 팔과 머리에 가려짐"
+  }
+ }
+}

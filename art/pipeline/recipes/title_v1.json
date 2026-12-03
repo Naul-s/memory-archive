@@ -1,0 +1,45 @@
+{
+ "round": "title_v1",
+ "seed": 11,
+ "out": "records/title/v1",
+ "arms": {
+  "title_a_bg": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school, old school building, red brick, courtyard, cherry blossoms, sunset, orange sky, petals, wide shot. The front courtyard of an old red-brick Korean high school building at sunset, seen at eye level from the center of a brick-paved path. Cherry blossom trees frame both sides, petals drifting. The building's windows glow orange. The upper left sky is open and simple, with a few soft clouds and no birds or objects. Clean anime lineart, flat two-tone cel shading, warm light.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, sign text, 1girl, 1boy, person, people, character, human, crowd, realistic, 3d",
+   "desc": "타이틀 A 배경: 노을의 구관 앞마당, 양옆 벚나무"
+  },
+  "title_b_bg": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school, lost and found room, wooden desk, window, sunlight, light rays, shelves, cardboard boxes, spring. Inside a small lost-and-found room of an old school, seen straight on at seated eye level. A long wooden desk runs across the foreground with an open ledger and a few lost items on it. Behind it, a window on the left lets in warm spring sunlight in rays; wooden shelves with labeled cardboard boxes stand on the right. The space above and behind the desk is empty. Clean anime lineart, flat two-tone cel shading, warm light.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, sign text, 1girl, 1boy, person, people, character, human, crowd, realistic, 3d",
+   "desc": "타이틀 B 배경: 보관함 안, 정면의 나무 책상, 왼쪽 창으로 드는 봄볕"
+  }
+ }
+}

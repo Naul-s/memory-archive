@@ -1,0 +1,96 @@
+{
+ "round": "haru_pixsrc",
+ "seed": 11,
+ "out": "records/haru_ref/pixsrc",
+ "arms": {
+  "a_star": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "hires": {
+    "scale": 1.5,
+    "denoise": 0.4,
+    "steps": 20
+   },
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, light smile, closed mouth, blush, shiny hair, game cg, official art, cowboy shot, standing, three-quarter view, looking at viewer, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook"
+  },
+  "b_clean": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, light smile, closed mouth, blush, shiny hair, game cg, official art, cowboy shot, standing, three-quarter view, looking at viewer, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps"
+  },
+  "c_bold": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, light smile, closed mouth, blush, shiny hair, game cg, official art, cowboy shot, standing, three-quarter view, looking at viewer, anime coloring, cel shading, outline, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, (blue hair:1.2), multicolored hair, twin braids, thick braid, glasses, pink notebook, black notebook, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, gradient, soft shading, detailed hair"
+  }
+ }
+}

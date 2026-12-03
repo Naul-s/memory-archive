@@ -1,0 +1,73 @@
+{
+ "round": "side_v1",
+ "seed": 11,
+ "out": "records/chars/side/src",
+ "arms": {
+  "teacher": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, solo, original, 1girl, mature female, woman in her thirties, short bob hair, dark brown hair, brown eyes, kind tired smile, light grey cardigan over a white blouse, long navy skirt, holding a black attendance book to her chest, school teacher, official art, cowboy shot, standing, facing viewer, looking at viewer, simple background, grey background, anime coloring, cel shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, messy hair, floating hair, hair strand, wind, child, loli, school uniform, glasses"
+  },
+  "mom": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, solo, original, 1girl, mature female, woman in her late forties, black hair tied back in a low bun, a few loose strands, gentle tired eyes, slight smile, beige knit cardigan over a plain cream blouse, holding a small bouquet of flowers, official art, cowboy shot, standing, facing viewer, looking at viewer, simple background, grey background, anime coloring, cel shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, messy hair, floating hair, hair strand, wind, child, loli, school uniform, young"
+  },
+  "grandma": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, solo, original, 1girl, old woman, grandmother in her seventies, short permed grey hair, wrinkles, warm smile, floral blouse with a red apron, rolled-up sleeves, korean snack bar owner, official art, cowboy shot, standing, facing viewer, looking at viewer, simple background, grey background, anime coloring, cel shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, messy hair, floating hair, hair strand, wind, child, young, school uniform"
+  }
+ }
+}

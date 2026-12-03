@@ -1,0 +1,29 @@
+{
+ "round": "cg_true_v9p",
+ "seed": 11,
+ "out": "records/cg/v9",
+ "arms": {
+  "a_photo2": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    77,
+    88,
+    99,
+    111
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, 1boy, group photo, summer festival, evening, paper lanterns, festival banner, laughing, blush, peace sign, cowboy shot, looking at viewer, boy's face hidden. A group photo taken by a camera on a tripod at a school summer festival in the evening, in front of a blank hand-made cloth banner and glowing paper lanterns. Four high school students of normal, similar heights stand close together. In the middle stands a boy in a plain white short-sleeved shirt, only slightly taller than the girls; his face is completely hidden: Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her left cheek, round blue eyes, in a cream short-sleeved knit top and a light blue skirt, stands right in front of him and her head covers his face, she holds his sleeve and smiles with a blush; on the left, Yeoreum: warm chestnut brown hair in a high ponytail tied with an orange scrunchie, side-swept bangs, amber brown eyes, thick eyebrows, cheerful face, in a white short-sleeved school shirt, hugs his arm and raises a peace sign beside his head; on the right, Gaeul: long soft pale lavender hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed lavender eyes, no hairclip, in a loose light grey knit top, rests her hand on his shoulder with a small shy smile. Only the boy's shoulders and hands are visible. Clean anime lineart, flat two-tone cel shading, plain eyes without any symbols.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame, star-shaped pupils, symbol-shaped pupils, x hair ornament, emphasis lines, boy's face, boy's eyes, giant, size difference, child, text, sign, kanji"
+  }
+ }
+}

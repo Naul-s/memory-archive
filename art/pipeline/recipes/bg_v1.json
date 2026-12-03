@@ -1,0 +1,1127 @@
+{
+ "round": "bg_v1",
+ "seed": 22,
+ "out": "records/bg/v1/src",
+ "arms": {
+  "lostfound_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, evening, sunset, orange light, long shadows. A small lost and found room at the end of the first-floor hallway of an old Korean high school building, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a metal bucket, a reception desk with an open ledger book in the middle, a window on the right. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "lostfound_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, night, fluorescent light, dark windows. A small lost and found room at the end of the first-floor hallway of an old Korean high school building, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a metal bucket, a reception desk with an open ledger book in the middle, a window on the right. It is night; fluorescent lights inside, dark windows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "lostfound_winter": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, winter, cold light, pale sky. A small lost and found room at the end of the first-floor hallway of an old Korean high school building, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a metal bucket, a reception desk with an open ledger book in the middle, a window on the right. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "lostfound_morning": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, morning, soft sunlight. A small lost and found room at the end of the first-floor hallway of an old Korean high school building, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a metal bucket, a reception desk with an open ledger book in the middle, a window on the right. Soft morning light. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "lostfound_rain": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, rain, overcast, grey light, raindrops on window. A small lost and found room at the end of the first-floor hallway of an old Korean high school building, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a metal bucket, a reception desk with an open ledger book in the middle, a window on the right. It is raining; grey light and rain on the windows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "lostfound_new": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, small storage room, school, new building, white walls, metal shelves, cardboard boxes, umbrellas, desk, window, day, bright sunlight, blue sky. A small, clean lost and found room in a newer school building: white walls, two short metal shelves with a few boxes and umbrellas, a plain desk by a bright window. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "hospital_room": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, hospital room, hospital bed, curtain, window, flower vase, medical equipment, day, bright sunlight, blue sky. A quiet hospital room: a bed half hidden by a pale curtain, a small vase of flowers on the windowsill, a monitor on a stand. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "hospital_hall": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, hospital corridor, doors, handrail, linoleum floor, fluorescent light, day, bright sunlight, blue sky. A long hospital corridor with numbered doors and a wall handrail, polished floor. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "hospital_lobby": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, hospital lobby, reception counter, waiting chairs, glass doors, day, bright sunlight, blue sky. A city hospital lobby: a reception counter, rows of waiting chairs, glass entrance doors. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "hospital_ceiling": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, ceiling, hospital, fluorescent light, from below, white, morning, soft sunlight. A plain white hospital ceiling seen from a bed, one rectangular light, the top edge of a curtain rail. Soft morning light. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_stairs_inside": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, staircase, stairs, school, old building, wooden handrail, landing, window, evening, sunset, orange light, long shadows. A wide staircase inside an old school building, seen from the bottom: seven steps up to a landing with a window, a worn wooden handrail. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_stairs": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, staircase, stairs, school, old building, wooden handrail, landing, window, day, bright sunlight, blue sky. A wide staircase inside an old school building, seen from the bottom: seven steps up to a landing with a window, a worn wooden handrail. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_stairs_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, staircase, stairs, school, old building, wooden handrail, landing, window, night, dark, moonlight, blue tones. A wide staircase inside an old school building, seen from the bottom: seven steps up to a landing with a window, a worn wooden handrail. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_stairs_cover": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, staircase, construction barrier, grey sheet, metal pipe frame, plywood door, school, winter, cold light, pale sky. The bottom of an old school staircase closed off by a construction barrier: a metal pipe frame wrapped in a grey sheet with a plywood door, warning tape. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_hall": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school hallway, wooden floor, old building, windows, sliding doors, day, bright sunlight, blue sky. The long hallway of an old wooden school building: worn wooden floor, classroom sliding doors on one side, windows on the other. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_hall_winter": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school hallway, wooden floor, old building, windows, sliding doors, winter, cold light, pale sky. The long hallway of an old wooden school building: worn wooden floor, classroom sliding doors on one side, windows on the other. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_hall_cover": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school hallway, construction barrier, grey sheet, metal pipe frame, boxes, old building, winter, cold light, pale sky. The hallway of an old school building being emptied for demolition: stacked boxes, and at the end a grey construction sheet on a pipe frame blocks the stairs. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_back": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, back of school building, brick wall, metal ladder, weeds, old building, evening, sunset, orange light, long shadows. The back side of an old two-story school building: a steel ladder fixed to the wall reaching a second-floor window, weeds along the wall. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_back_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, back of school building, brick wall, metal ladder, weeds, old building, night, dark, moonlight, blue tones. The back side of an old two-story school building: a steel ladder fixed to the wall reaching a second-floor window, weeds along the wall. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_2f_hall": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school hallway, wooden floor, dust, abandoned, plywood wall, window, night, dark, moonlight, blue tones. The abandoned second-floor hallway of an old school building, thick dust on the wooden floor, the far end where the stairs used to be is boarded up with plywood. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_entrance": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school entrance, shoe lockers, glass door, old building, day, bright sunlight, blue sky. The entrance hall of an old school building: rows of wooden shoe lockers, a glass double door to the outside. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_entrance_sunset": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school entrance, shoe lockers, glass door, old building, sunset, orange sky, long shadows. The entrance hall of an old school building: rows of wooden shoe lockers, a glass double door to the outside. The sky is orange at sunset. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "oldbuilding_locked": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school building, chained door, padlock, notice board, old building, demolition notice, winter, cold light, pale sky. The front door of an old school building locked with a chain and padlock, a demolition notice taped to the glass. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "storage_2f": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, storage room, gym equipment, vaulting box, rope, sacks, dust, night, dark, moonlight, blue tones. A dusty second-floor storage room: a vaulting box, a coiled tug-of-war rope, sacks of flags, old desks. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "newbuilding_hall": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school hallway, modern building, white walls, linoleum floor, windows, day, bright sunlight, blue sky. The bright hallway of a modern school building: white walls, a pale linoleum floor, a row of windows. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "newbuilding_hall_spring": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, school hallway, modern building, white walls, linoleum floor, windows, spring, bright, flower petals. The bright hallway of a modern school building: white walls, a pale linoleum floor, a row of windows. A bright spring day. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "classroom_spring": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, classroom, school desk, school chair, chalkboard, window, korean high school, spring, bright, flower petals. An ordinary Korean high school classroom seen from the back corner: rows of desks and chairs, a green chalkboard at the front, tall windows along the left wall. A bright spring day. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "classroom_morning": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, classroom, school desk, school chair, chalkboard, window, korean high school, morning, soft sunlight. An ordinary Korean high school classroom seen from the back corner: rows of desks and chairs, a green chalkboard at the front, tall windows along the left wall. Soft morning light. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "classroom_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, classroom, school desk, school chair, chalkboard, window, korean high school, evening, sunset, orange light, long shadows. An ordinary Korean high school classroom seen from the back corner: rows of desks and chairs, a green chalkboard at the front, tall windows along the left wall. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "classroom_rain": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, classroom, school desk, school chair, chalkboard, window, korean high school, rain, overcast, grey light, raindrops on window. An ordinary Korean high school classroom seen from the back corner: rows of desks and chairs, a green chalkboard at the front, tall windows along the left wall. It is raining; grey light and rain on the windows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "library_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, library, bookshelf, reading desk, school library, window, evening, sunset, orange light, long shadows. A quiet school library: tall wooden bookshelves, long reading tables, a lending counter on the side, windows along one wall. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "library_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, library, bookshelf, reading desk, school library, window, night, fluorescent light, dark windows. A quiet school library: tall wooden bookshelves, long reading tables, a lending counter on the side, windows along one wall. It is night; fluorescent lights inside, dark windows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "library_day": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, library, bookshelf, reading desk, school library, window, day, bright sunlight, blue sky. A quiet school library: tall wooden bookshelves, long reading tables, a lending counter on the side, windows along one wall. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "library_rain": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, library, bookshelf, reading desk, school library, window, rain, overcast, grey light, raindrops on window. A quiet school library: tall wooden bookshelves, long reading tables, a lending counter on the side, windows along one wall. It is raining; grey light and rain on the windows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "library_blackout": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, library, bookshelf, reading desk, school library, window, night, dark, power outage, no lights, faint light from window. A quiet school library: tall wooden bookshelves, long reading tables, a lending counter on the side, windows along one wall. The lights are out in a power outage; only faint light from outside. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "library_prep_room": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, small room, metal bookshelf, book cart, cardboard boxes, narrow room, day, bright sunlight, blue sky. A narrow library preparation room behind the lending counter: steel bookshelves, two book carts, rows of small notebooks with labeled spines on the bottom shelf. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "teachers_room": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, staff room, office desks, documents, cardboard boxes, school, day, bright sunlight, blue sky. A high school teachers' office: rows of cluttered desks, stacks of papers and cardboard boxes of old class journals. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "staffroom": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, staff room, office desks, documents, cardboard boxes, school, evening, sunset, orange light, long shadows. A high school teachers' office: rows of cluttered desks, stacks of papers and cardboard boxes of old class journals. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "track_day": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school, running track, athletic field, bleachers, sky, day, bright sunlight, blue sky. A high school dirt running track with white lanes, concrete bleachers on one side, the school building in the distance. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "track_sunset": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school, running track, athletic field, bleachers, sky, sunset, orange sky, long shadows. A high school dirt running track with white lanes, concrete bleachers on one side, the school building in the distance. The sky is orange at sunset. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "track_spring": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school, running track, athletic field, bleachers, sky, spring, bright, flower petals. A high school dirt running track with white lanes, concrete bleachers on one side, the school building in the distance. A bright spring day. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "track_rain": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school, running track, athletic field, bleachers, sky, rain, overcast, grey light, raindrops on window. A high school dirt running track with white lanes, concrete bleachers on one side, the school building in the distance. It is raining; grey light and rain on the windows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "track_dawn": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school, running track, athletic field, bleachers, sky, dawn, pale blue light. A high school dirt running track with white lanes, concrete bleachers on one side, the school building in the distance. Pale blue light just before sunrise. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "stand_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, bleachers, concrete steps, school field, sky, night, dark, moonlight, blue tones. The top row of concrete bleachers overlooking a school field. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "ground_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school ground, festival tents, banners, lanterns, night, night, dark, moonlight, blue tones. A school ground at night lined with white festival tents, hand-written banners and strings of lanterns. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "festival_day": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, festival, food stalls, tents, lanterns, school ground, crowd silhouettes in distance, day, bright sunlight, blue sky. A small school summer festival: food stalls under white tents, strings of paper lanterns, a stage in the distance. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "festival_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, festival, food stalls, tents, lanterns, school ground, crowd silhouettes in distance, evening, sunset, orange light, long shadows. A small school summer festival: food stalls under white tents, strings of paper lanterns, a stage in the distance. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "festival_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, festival, food stalls, tents, lanterns, school ground, crowd silhouettes in distance, night, dark, moonlight, blue tones. A small school summer festival: food stalls under white tents, strings of paper lanterns, a stage in the distance. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "festival_stage": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, festival, outdoor stage, banner, lights, school ground, evening, sunset, orange light, long shadows. A simple outdoor stage at a school festival with a cloth banner and stage lights. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "gym_graduation": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, gymnasium, graduation ceremony, rows of chairs, stage, banner, flowers, winter, cold light, pale sky. A school gymnasium set for a graduation ceremony: rows of folding chairs, a stage with flowers and a cloth banner. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "snackbar": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, small restaurant, korean snack bar, counter, menu boards, stools, steam, evening, sunset, orange light, long shadows. A tiny old Korean snack bar: a steel counter with pots of red rice cakes, hand-written menu boards on the wall, round stools. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "snackbar_alley": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, narrow alley, market, shop shutters, signboards, power lines, night, dark, moonlight, blue tones. A narrow market alley behind a small snack bar: closed shop shutters, faded signboards, tangled power lines. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "market_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, traditional market, street, shops, awnings, signboards, power lines, evening, sunset, orange light, long shadows. A Korean traditional market street: shops with striped awnings, crates of fruit, faded signboards, power lines overhead. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "street_morning": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, residential street, korea, houses, utility poles, crosswalk, morning, soft sunlight. A quiet residential street in a Korean coastal town: low houses, utility poles, a crosswalk. Soft morning light. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "street_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, residential street, korea, houses, utility poles, crosswalk, evening, sunset, orange light, long shadows. A quiet residential street in a Korean coastal town: low houses, utility poles, a crosswalk. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "bus_stop_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, bus stop, bus shelter, bench, road, street lamp, evening, sunset, orange light, long shadows. A small bus stop with a shelter and bench by a road in a Korean town. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "bus_inside": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, bus interior, seats, handrails, windows, scenery through window, day, bright sunlight, blue sky. The inside of a city bus: rows of seats, hanging straps, the town passing by the windows. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "bus_evening": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, bus interior, seats, handrails, windows, scenery through window, evening, sunset, orange light, long shadows. The inside of a city bus: rows of seats, hanging straps, the town passing by the windows. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "bus_day": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, bus interior, seats, handrails, windows, scenery through window, day, bright sunlight, blue sky. The inside of a city bus: rows of seats, hanging straps, the town passing by the windows. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "bus_dawn": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, bus interior, seats, handrails, windows, scenery through window, dawn, pale blue light. The inside of a city bus: rows of seats, hanging straps, the town passing by the windows. Pale blue light just before sunrise. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "train_inside": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, train interior, train seats, window, scenery, river, day, bright sunlight, blue sky. Inside a train car: window seats, the landscape and a river passing outside. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "station_spring": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, train station, platform, railway, blossoms, sky, spring, bright, flower petals. A small train station platform in spring with blooming plum trees at the end of the platform. A bright spring day. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "station_japan_spring": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, train station, platform, japan, cherry blossoms, sky, spring, bright, flower petals. A small Japanese train station platform in spring, cherry blossoms over the fence. A bright spring day. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "breakwater_sunset": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, breakwater, sea, concrete blocks, lighthouse, horizon, sunset, orange sky, long shadows. A concrete breakwater stretching into the sea, tetrapods along its side, a small red lighthouse at the end. The sky is orange at sunset. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "breakwater_night": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, breakwater, sea, concrete blocks, lighthouse, horizon, night, dark, moonlight, blue tones. A concrete breakwater stretching into the sea, tetrapods along its side, a small red lighthouse at the end. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "airplane_window": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, airplane window, clouds, sky, wing, day, bright sunlight, blue sky. The view through an airplane window: a wing and the sea of clouds below. Bright daylight. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "school_gate_winter": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school gate, school, wall, trees, road, winter, cold light, pale sky. The front gate of a Korean high school with a low wall and bare trees. A cold, pale winter afternoon. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "night_sky": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, night sky, fireworks, stars, school roof silhouette, night, dark, moonlight, blue tones. A dark summer night sky above the silhouette of a school, the first firework blooming. It is night; dim blue light and deep shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "snow_dawn": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, outdoors, school ground, snow, footprints, dawn, school building, dawn, pale blue light. A school ground covered in fresh snow at dawn, a line of footprints toward the gate. Pale blue light just before sunrise. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  },
+  "title": {
+   "model": "anima",
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, anime screenshot, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, evening, sunset, orange light, long shadows. A small lost and found room at the end of the first-floor hallway of an old Korean high school building, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a metal bucket, a reception desk with an open ledger book in the middle, a window on the right. Warm orange evening light makes long shadows. Clean anime background art for a visual novel, with flat colors, hard-edged cel shadows, bold simple shapes and few small details. Nobody is in the picture. The lower middle of the picture is open floor or ground.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, writing, sign text, 1girl, 1boy, person, people, character, human, crowd, photo, realistic, 3d, noise, cluttered",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    22
+   ]
+  }
+ }
+}

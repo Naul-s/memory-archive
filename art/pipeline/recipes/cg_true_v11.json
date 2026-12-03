@@ -1,0 +1,51 @@
+{
+ "round": "cg_true_v11",
+ "seed": 11,
+ "out": "records/cg/v11/wai",
+ "arms": {
+  "name_arm_75": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44
+   ],
+   "init": "cgv11_name.png",
+   "init_denoise": 0.75,
+   "mask": "cgv11_name_mask.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, pixel art, night, snow, indoors, window, upper body, standing side by side, girl on left: brown hair, high ponytail, orange scrunchie, orange scarf, navy duffel coat, girl in center: black hair, very long straight hair, blunt bangs, white scarf, navy duffel coat, arms at sides, arms down, both arms visible, long sleeves, girl on right: light purple hair, hair over one eye, braid, lavender scarf, navy duffel coat, toggle buttons, coat sleeves, folds, cel shading, clean lineart, dark outlines",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, extra arms, missing arms, hands, outstretched arms, reaching, text, watermark, signature, 4girls, 1boy, blurry"
+  },
+  "name_arm_90": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44
+   ],
+   "init": "cgv11_name.png",
+   "init_denoise": 0.9,
+   "mask": "cgv11_name_mask.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, pixel art, night, snow, indoors, window, upper body, standing side by side, girl on left: brown hair, high ponytail, orange scrunchie, orange scarf, navy duffel coat, girl in center: black hair, very long straight hair, blunt bangs, white scarf, navy duffel coat, arms at sides, arms down, both arms visible, long sleeves, girl on right: light purple hair, hair over one eye, braid, lavender scarf, navy duffel coat, toggle buttons, coat sleeves, folds, cel shading, clean lineart, dark outlines",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, extra arms, missing arms, hands, outstretched arms, reaching, text, watermark, signature, 4girls, 1boy, blurry"
+  }
+ }
+}

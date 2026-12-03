@@ -1,0 +1,58 @@
+{
+ "round": "cg_px_v5b",
+ "seed": 11,
+ "out": "records/cg/v5/wai",
+ "arms": {
+  "yeoreum_ward_door_side": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, (from side:1.3), (profile:1.2), standing in front of hospital room door, facing the door, looking at the door, hand on sliding door handle, hesitant, sad, hospital corridor, linoleum floor, fluorescent light, cowboy shot, cute, round face, blush",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin, looking at viewer, looking back, facing viewer, (looking at viewer:1.4), from behind, back view",
+   "desc": "여름 병실 문: 옆모습으로 문을 봄 (새 구도)",
+   "picked": "b"
+  },
+  "ledger_nextline_nb": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, no humans, still life, (close-up:1.2), (open notebook:1.3), school notebook, thin paper notebook, ruled lines, hand-drawn table columns, ballpoint pen on the page, last line empty, on a plain worn wooden counter, old school room, plain wall, cardboard boxes, simple, humble, evening sunlight, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, text, watermark, signature, readable text, letters, luxury, ornate, antique, leather book, hardcover book, fountain, fountain pen, chandelier, carved wood, mansion, library, desk lamp, gold, 1girl, 1boy, gradient, glossy",
+   "desc": "장부 다음 줄: 기존 근접 구도에서 공책·소박한 접수대로 (0.65)",
+   "init": "cgpx5_ledger.png",
+   "init_denoise": 0.65
+  }
+ }
+}

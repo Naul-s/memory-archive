@@ -1,0 +1,23 @@
+{
+  "round": "bg_test",
+  "seed": 11,
+  "out": "records/bg/test",
+  "arms": {
+    "wai_lostfound": {
+      "model": "wai",
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, newest, general, scenery, no humans, indoors, small lost and found room in an old korean high school, wooden shelves full of cardboard boxes, umbrellas in a bucket, folded clothes, a reception desk with an open ledger book, a sliding door, a window, evening, orange sunset light through the window, long shadows, dust, anime background, visual novel background, official art, clean lineart, cel shading, simple shapes",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, text, watermark, signature, 1girl, 1boy, people, person, character, blurry, photo, realistic, 3d, cluttered, noise",
+      "wh": [1344, 768],
+      "steps": 28, "cfg": 6.0, "sampler": "euler_ancestral", "scheduler": "normal",
+      "seeds": [11, 22]
+    },
+    "anima_lostfound": {
+      "model": "anima",
+      "pos": "masterpiece, best quality, safe, highres, newest, year 2025, scenery, no humans, indoors, lost and found room, school, wooden shelves, cardboard boxes, umbrellas, reception desk, open ledger, sliding door, window, evening, sunset, anime screenshot. A small lost and found room on the first floor of an old Korean high school, seen from the doorway: wooden shelves of labeled cardboard boxes, umbrellas leaning in a bucket, a desk with an open ledger. Warm orange evening light comes through one window and draws long shadows. Clean anime background art with flat colors, hard-edged shadows and simple readable shapes.",
+      "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, 1girl, 1boy, person, people, character, photo, realistic",
+      "wh": [1344, 768],
+      "steps": 35, "cfg": 4.5, "sampler": "er_sde", "scheduler": "simple",
+      "seeds": [11, 22]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "workflow": "workflows/qwen2512.json",
+  "out": "records/haru_ref/v1",
+  "jobs": [
+    {
+      "name": "qwen_s101",
+      "pos": "Anime-style character illustration for a visual novel. A 17-year-old Japanese exchange student girl, standing, shown from mid-thigh up in a three-quarter view with her head tilted slightly, looking calmly at the viewer with a quiet, expressionless face. She has very long straight black hair with a subtle blue sheen reaching her waist, neat straight-cut bangs just below her eyebrows, and one thin braid on the right side of her face tied with a light blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor school uniform: white blouse, navy sailor collar with two white stripes, a light blue neckerchief tied at the chest, and a navy pleated skirt. She holds a small worn pocket notebook in both hands in front of her chest, shoulders slightly hunched. Flat cel shading with two tones, crisp thin colored lineart, limited soft palette, plain white background, no text.",
+      "neg": "photo, realistic, 3d, glasses, smile, text, watermark, extra fingers, blurry, nsfw",
+      "w": 928,
+      "h": 1376,
+      "seed": 101
+    },
+    {
+      "name": "qwen_s202",
+      "pos": "Anime-style character illustration for a visual novel. A 17-year-old Japanese exchange student girl, standing, shown from mid-thigh up in a three-quarter view with her head tilted slightly, looking calmly at the viewer with a quiet, expressionless face. She has very long straight black hair with a subtle blue sheen reaching her waist, neat straight-cut bangs just below her eyebrows, and one thin braid on the right side of her face tied with a light blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor school uniform: white blouse, navy sailor collar with two white stripes, a light blue neckerchief tied at the chest, and a navy pleated skirt. She holds a small worn pocket notebook in both hands in front of her chest, shoulders slightly hunched. Flat cel shading with two tones, crisp thin colored lineart, limited soft palette, plain white background, no text.",
+      "neg": "photo, realistic, 3d, glasses, smile, text, watermark, extra fingers, blurry, nsfw",
+      "w": 928,
+      "h": 1376,
+      "seed": 202
+    },
+    {
+      "name": "qwen_s303",
+      "pos": "Anime-style character illustration for a visual novel. A 17-year-old Japanese exchange student girl, standing, shown from mid-thigh up in a three-quarter view with her head tilted slightly, looking calmly at the viewer with a quiet, expressionless face. She has very long straight black hair with a subtle blue sheen reaching her waist, neat straight-cut bangs just below her eyebrows, and one thin braid on the right side of her face tied with a light blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor school uniform: white blouse, navy sailor collar with two white stripes, a light blue neckerchief tied at the chest, and a navy pleated skirt. She holds a small worn pocket notebook in both hands in front of her chest, shoulders slightly hunched. Flat cel shading with two tones, crisp thin colored lineart, limited soft palette, plain white background, no text.",
+      "neg": "photo, realistic, 3d, glasses, smile, text, watermark, extra fingers, blurry, nsfw",
+      "w": 928,
+      "h": 1376,
+      "seed": 303
+    },
+    {
+      "name": "qwen_s404",
+      "pos": "Anime-style character illustration for a visual novel. A 17-year-old Japanese exchange student girl, standing, shown from mid-thigh up in a three-quarter view with her head tilted slightly, looking calmly at the viewer with a quiet, expressionless face. She has very long straight black hair with a subtle blue sheen reaching her waist, neat straight-cut bangs just below her eyebrows, and one thin braid on the right side of her face tied with a light blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor school uniform: white blouse, navy sailor collar with two white stripes, a light blue neckerchief tied at the chest, and a navy pleated skirt. She holds a small worn pocket notebook in both hands in front of her chest, shoulders slightly hunched. Flat cel shading with two tones, crisp thin colored lineart, limited soft palette, plain white background, no text.",
+      "neg": "photo, realistic, 3d, glasses, smile, text, watermark, extra fingers, blurry, nsfw",
+      "w": 928,
+      "h": 1376,
+      "seed": 404
+    }
+  ]
+}

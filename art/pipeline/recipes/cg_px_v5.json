@@ -1,0 +1,58 @@
+{
+ "round": "cg_px_v5",
+ "seed": 11,
+ "out": "records/cg/v5/wai",
+ "arms": {
+  "yeoreum_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "init": "cgpx4_yeoreum_ward_door.png",
+   "init_denoise": 0.55,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, standing in front of door, hand on door, from behind, looking back over shoulder, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, tense, out of breath, cute, round face, large eyes, blush, pale skin, from side, profile, looking at door, facing door, hand on door handle, hesitant, looking away from viewer",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin, looking at viewer, looking back, facing viewer",
+   "desc": "여름 병실 문: 문 쪽을 보게 (사용자 메모)",
+   "picked": "b"
+  },
+  "ledger_nextline": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, no humans, still life, close-up, open school notebook on a plain old wooden reception counter, simple ruled notebook with handwritten table columns, duty log notebook, ballpoint pen on the page, last line empty, lost and found room in an old school building, plain wooden shelves with cardboard boxes in background, worn wooden counter, simple and humble, evening sunlight from window, quiet, nostalgic",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, text, watermark, signature, readable text, letters, luxury, ornate, antique, leather book, hardcover book, fountain, fountain pen, chandelier, carved wood, mansion, library, desk lamp, gold, 1girl, 1boy, gradient, glossy",
+   "desc": "장부 다음 줄 새로: 소박한 보관함 접수대와 공책 장부 (사용자 메모)"
+  }
+ }
+}

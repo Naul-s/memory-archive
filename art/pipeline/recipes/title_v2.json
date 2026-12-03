@@ -1,0 +1,99 @@
+{
+ "round": "title_v2",
+ "seed": 11,
+ "out": "records/title/v2",
+ "arms": {
+  "title_a_45": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "title_collage_a.png",
+   "init_denoise": 0.45,
+   "face": {
+    "denoise": 0.25
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, cat, standing close together, upper body, looking at viewer, smile, outdoors, school, red brick, cherry blossoms, sunset, petals. Three high school girls stand close together on the left side of the picture in front of an old red-brick school building at sunset, under cherry blossom trees, looking at the viewer. An orange tabby cat sits at the bottom left. Left: Yeoreum, a cheerful tanned girl with chestnut brown hair in a high ponytail tied with an orange scrunchie and a green hair clip, open-mouthed grin, white shirt with a loose wine-red bow and an open white track jacket with green trim. Center, in front: Haru, a quiet girl with very long straight black hair, blunt bangs and one thin braid, blue-grey eyes with small yellow star highlights, gentle smile, white Japanese sailor uniform with a navy collar and a light blue neckerchief. Right: Gaeul, a sleepy-eyed older girl with pale lavender-grey hair in one loose braid over her left shoulder, a mole under her eye, soft smile, oversized cream cardigan with sleeves covering her hands and a mustard-yellow bow. Clean anime lineart, flat two-tone cel shading, warm light, the right side of the picture kept simple for a title menu.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, pixel art, pixelated, nsfw, glasses, realistic, 3d, extra people, 1boy, bad hands, extra fingers",
+   "desc": "타이틀 A: 밑그림을 녹임 (0.45, 원래 모습 많이 남김)"
+  },
+  "title_a_60": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "title_collage_a.png",
+   "init_denoise": 0.6,
+   "face": {
+    "denoise": 0.25
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, cat, standing close together, upper body, looking at viewer, smile, outdoors, school, red brick, cherry blossoms, sunset, petals. Three high school girls stand close together on the left side of the picture in front of an old red-brick school building at sunset, under cherry blossom trees, looking at the viewer. An orange tabby cat sits at the bottom left. Left: Yeoreum, a cheerful tanned girl with chestnut brown hair in a high ponytail tied with an orange scrunchie and a green hair clip, open-mouthed grin, white shirt with a loose wine-red bow and an open white track jacket with green trim. Center, in front: Haru, a quiet girl with very long straight black hair, blunt bangs and one thin braid, blue-grey eyes with small yellow star highlights, gentle smile, white Japanese sailor uniform with a navy collar and a light blue neckerchief. Right: Gaeul, a sleepy-eyed older girl with pale lavender-grey hair in one loose braid over her left shoulder, a mole under her eye, soft smile, oversized cream cardigan with sleeves covering her hands and a mustard-yellow bow. Clean anime lineart, flat two-tone cel shading, warm light, the right side of the picture kept simple for a title menu.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, pixel art, pixelated, nsfw, glasses, realistic, 3d, extra people, 1boy, bad hands, extra fingers",
+   "desc": "타이틀 A: 밑그림을 녹임 (0.6, 더 일러스트답게)"
+  },
+  "title_b_45": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "title_collage_b.png",
+   "init_denoise": 0.45,
+   "face": {
+    "denoise": 0.25
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, cat, sitting side by side, behind desk, upper body, looking at viewer, smile, indoors, lost and found room, sunlight, window. Inside a small lost-and-found room of an old school, three high school girls sit side by side behind a long wooden desk on the left side of the picture, leaning forward and looking at the viewer with smiles. Warm spring sunlight comes through the window on the left; shelves of cardboard boxes stand on the right. An orange tabby cat sits on the desk next to an open ledger. Left: Yeoreum, a cheerful tanned girl with chestnut brown hair in a high ponytail tied with an orange scrunchie and a green hair clip, open-mouthed grin, white shirt with a loose wine-red bow and an open white track jacket with green trim. Center, in front: Haru, a quiet girl with very long straight black hair, blunt bangs and one thin braid, blue-grey eyes with small yellow star highlights, gentle smile, white Japanese sailor uniform with a navy collar and a light blue neckerchief. Right: Gaeul, a sleepy-eyed older girl with pale lavender-grey hair in one loose braid over her left shoulder, a mole under her eye, soft smile, oversized cream cardigan with sleeves covering her hands and a mustard-yellow bow. Clean anime lineart, flat two-tone cel shading, warm light, the right side of the picture kept simple for a title menu.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, pixel art, pixelated, nsfw, glasses, realistic, 3d, extra people, 1boy, bad hands, extra fingers",
+   "desc": "타이틀 B: 밑그림을 녹임 (0.45)"
+  },
+  "title_b_60": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "title_collage_b.png",
+   "init_denoise": 0.6,
+   "face": {
+    "denoise": 0.25
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, cat, sitting side by side, behind desk, upper body, looking at viewer, smile, indoors, lost and found room, sunlight, window. Inside a small lost-and-found room of an old school, three high school girls sit side by side behind a long wooden desk on the left side of the picture, leaning forward and looking at the viewer with smiles. Warm spring sunlight comes through the window on the left; shelves of cardboard boxes stand on the right. An orange tabby cat sits on the desk next to an open ledger. Left: Yeoreum, a cheerful tanned girl with chestnut brown hair in a high ponytail tied with an orange scrunchie and a green hair clip, open-mouthed grin, white shirt with a loose wine-red bow and an open white track jacket with green trim. Center, in front: Haru, a quiet girl with very long straight black hair, blunt bangs and one thin braid, blue-grey eyes with small yellow star highlights, gentle smile, white Japanese sailor uniform with a navy collar and a light blue neckerchief. Right: Gaeul, a sleepy-eyed older girl with pale lavender-grey hair in one loose braid over her left shoulder, a mole under her eye, soft smile, oversized cream cardigan with sleeves covering her hands and a mustard-yellow bow. Clean anime lineart, flat two-tone cel shading, warm light, the right side of the picture kept simple for a title menu.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, signature, watermark, text, letters, pixel art, pixelated, nsfw, glasses, realistic, 3d, extra people, 1boy, bad hands, extra fingers",
+   "desc": "타이틀 B: 밑그림을 녹임 (0.6)"
+  }
+ }
+}

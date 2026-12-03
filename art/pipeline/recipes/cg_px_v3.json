@@ -1,0 +1,69 @@
+{
+ "round": "cg_px_v3",
+ "seed": 11,
+ "out": "records/cg/v3/wai",
+ "arms": {
+  "haru_cranes": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.55
+   },
+   "init": "cgpx_haru_cranes_v1.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, cute, round face, large eyes, round eyes, tareme, pale skin, blush, blush stickers, small mouth, soft face, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, sitting at counter, unfolding paper crane, many paper cranes, origami cranes piled on counter, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, evening, warm lamp light, upper body, looking down, gentle smile, happy",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, narrow eyes, tan, dark skin, tsurime",
+   "desc": "하루 CG 귀엽게: haru_cranes"
+  },
+  "haru_sea_cry": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.55
+   },
+   "init": "cgpx_haru_sea_cry_v1.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, cute, round face, large eyes, round eyes, tareme, pale skin, blush, blush stickers, small mouth, soft face, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, crying, (tears:1.3), streaming tears, tears on cheeks, teary eyes, sad, trembling lips, standing on breakwater, concrete pier, autumn sea, sunset, wind, hair blowing, from side, wide shot, emotional",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, narrow eyes, tan, dark skin, tsurime, smile",
+   "desc": "하루 CG 귀엽게: haru_sea_cry"
+  }
+ }
+}

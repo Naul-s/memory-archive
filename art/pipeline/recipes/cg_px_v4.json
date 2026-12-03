@@ -1,0 +1,902 @@
+{
+ "round": "cg_px_v4",
+ "seed": 11,
+ "out": "records/cg/v4/wai",
+ "arms": {
+  "bad_spring_hall": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_bad_spring_hall.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1boy, from behind, back of head, short dark brown hair, faceless male, school uniform, dark green blazer, solo, walking away, school hallway, new building, spring, cherry blossoms outside window, sunlight, long corridor, lonely, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: bad_spring_hall (0.4)",
+   "picked": "a"
+  },
+  "gaeul_first_page": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, standing beside hospital bed, holding open notebook, reading notebook, looking down, gentle smile, hospital room, white sheets, window, curtain half open, empty windowsill, winter morning light, upper body, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin, sitting, desk, chair, flower",
+   "desc": "CG 새 구도: gaeul_first_page"
+  },
+  "gaeul_first_page_wake": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_gaeul_first_page_wake.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo focus, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, duffel coat, grey duffel coat, light purple scarf, sleeves past fingers, showing notebook to viewer, open notebook, pov, pov hands, first-person view, lying in bed, hospital room, hospital bed, white sheets, window, curtain, morning light, smile, tears, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: gaeul_first_page_wake (0.4)",
+   "picked": "a"
+  },
+  "gaeul_stairs_two": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_gaeul_stairs_two.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, duffel coat, grey duffel coat, light purple scarf, sleeves past fingers, climbing stairs together, girl holding boy's sleeve, indoors, old school building, wooden staircase, handrail, from below, from behind, winter, evening light through window, together, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, outdoors, snow, male face, boy looking at viewer, profile, side view of boy, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: gaeul_stairs_two (0.4)",
+   "picked": "a"
+  },
+  "gaeul_station_kiss": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_gaeul_station_kiss.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, casual clothes, cream cardigan, sleeves past fingers, girl facing viewer, covering mouth with sleeve, blush, train station platform, spring, cherry blossoms, romantic, cowboy shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, male face, boy looking at viewer, profile, side view of boy, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: gaeul_station_kiss (0.4)",
+   "picked": "b"
+  },
+  "gaeul_train_page": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_gaeul_train_page.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, duffel coat, grey duffel coat, light purple scarf, sleeves past fingers, sitting in train, train interior, window, reading notebook, looking down, winter landscape outside, quiet, melancholic, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: gaeul_train_page (0.4)",
+   "picked": "a"
+  },
+  "gaeul_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_gaeul_ward_door.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, standing in front of door, hand on door, from behind, looking back over shoulder, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, tense, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: gaeul_ward_door (0.4)",
+   "picked": "b"
+  },
+  "haru_after": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_haru_after.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, casual clothes, white blouse, light blue cardigan, standing in front of train station, japanese town, cherry blossoms, spring, waving, looking at viewer, smile, wide shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: haru_after (0.4)",
+   "picked": "b"
+  },
+  "haru_after_kiss": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, 1boy, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, white blouse, light blue cardigan, kiss, side view, from side, silhouette, backlighting, sunset, on tiptoes, train station platform, cherry blossoms, petals, romantic, cowboy shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, detailed male face, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: haru_after_kiss (0.45)",
+   "picked": "redo",
+   "note": "옆에서 키스하는 모습으로 그리는게 좀더 나을듯 싶음",
+   "init": "cgpx4_haru_after_kiss.png",
+   "init_denoise": 0.45
+  },
+  "haru_lastnight": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, school uniform, dark green blazer, dark red neck ribbon, green plaid skirt, sleeves past wrists, standing in doorway, holding key ring, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, night, moonlight from window, blue moonlight, looking at viewer, shy smile, blush, cowboy shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: haru_lastnight (0.4)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_haru_lastnight.png",
+   "init_denoise": 0.4
+  },
+  "haru_morning_ward": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_haru_morning_ward.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo focus, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, school uniform, dark green blazer, dark red neck ribbon, green plaid skirt, sitting beside hospital bed, holding hands, pov, pov hands, first-person view, lying in bed, hospital room, hospital bed, white sheets, window, curtain, morning light, tears of joy, smile, close-up, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, red hair, streaked hair, colored inner hair, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: haru_morning_ward (0.4)",
+   "picked": "b"
+  },
+  "haru_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, from side, profile, looking at door, hand reaching for door handle, hesitant, standing in front of door, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, dim, tense, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, multiple girls, twins, streaked hair, colored inner hair, looking at viewer, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: haru_ward_door (0.4)",
+   "picked": "redo",
+   "note": "화면 쳐다보는게 어색함 병실 문을 쳐다보던지 하는게 좀더 자연스러울듯함",
+   "init": "cgpx4_haru_ward_door.png",
+   "init_denoise": 0.4
+  },
+  "ledger_nextline": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, no humans, still life, close-up, open ledger book on wooden counter, ruled lines, table columns, last line empty, fountain pen resting on page, lost and found room, warm evening light, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, readable text, letters, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: ledger_nextline (0.4)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_ledger_nextline.png",
+   "init_denoise": 0.4
+  },
+  "spring_hall_back": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_spring_hall_back.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1boy, from behind, back of head, short dark brown hair, faceless male, school uniform, dark green blazer, solo, standing in hallway, school hallway, spring, sunlight through windows, cherry blossoms, lonely, wide shot",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: spring_hall_back (0.4)",
+   "picked": "a"
+  },
+  "true_confess": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, on left: girl with (light purple hair:1.1), lavender hair, single braid over shoulder, half-closed eyes, purple eyes, in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, crying, on right: girl with brown hair, (orange hair:0.5), high ponytail, orange scrunchie, hairclip, amber eyes, blanket, sitting together at counter, heads close together, writing on one sheet of paper, from above, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, night, desk lamp, warm light, emotional, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: true_confess (0.6)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_true_confess.png",
+   "init_denoise": 0.6
+  },
+  "true_name": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, duffel coats, scarves, different hairstyles, different hair colors, on left: girl with brown hair, (orange hair:0.5), high ponytail, orange scrunchie, hairclip, amber eyes, orange scarf, in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, on right: girl with (light purple hair:1.1), lavender hair, single braid over shoulder, half-closed eyes, purple eyes, light purple scarf, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, night, snow outside window, moonlight, calling out, open mouth, tears, reaching toward viewer, outstretched hands, pov, pov hands, first-person view, emotional, light particles, cowboy shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: true_name (0.6)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_true_name.png",
+   "init_denoise": 0.6
+  },
+  "true_photo": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, on left: girl with (light purple hair:1.1), lavender hair, single braid over shoulder, half-closed eyes, purple eyes, second from left: girl with brown hair, (orange hair:0.5), high ponytail, orange scrunchie, hairclip, amber eyes, on right: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, 1boy, boy in foreground, from behind boy, boy facing away from viewer, back view, back of head, short dark brown hair, dark green blazer, group photo, festival, summer evening, paper lanterns, girls hugging boy's arms from both sides, girl on boy's back, laughing, blush, wide shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, male face, boy looking at viewer, side view of boy, japanese text, sign, kanji, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: true_photo (0.6)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_true_photo.png",
+   "init_denoise": 0.6
+  },
+  "true_together": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, on left: girl with brown hair, (orange hair:0.5), high ponytail, orange scrunchie, hairclip, amber eyes, white track jacket, in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, on right: girl with (light purple hair:1.1), lavender hair, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, standing side by side behind counter, each holding a paper form, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, evening, warm light, determined, looking at viewer, cowboy shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: true_together (0.6)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_true_together.png",
+   "init_denoise": 0.6
+  },
+  "true_wake": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 3girls, multiple girls, pov, from below, viewer lying in hospital bed, three girls leaning over viewer, faces in a circle, looking down at viewer, on left: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, in center: girl with brown hair, (orange hair:0.5), high ponytail, orange scrunchie, hairclip, amber eyes, on right: girl with (light purple hair:1.1), lavender hair, single braid over shoulder, half-closed eyes, purple eyes, tears of joy, smile, blush, hospital ceiling, ceiling light, morning light, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 1girl, solo, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin, 1boy, person lying in bed, girl lying in bed, solo",
+   "desc": "CG 새 구도: true_wake"
+  },
+  "true_ward": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 3girls, multiple girls, black hair, very long hair, blunt bangs, brown hair, high ponytail, light purple hair, single braid, girl in sailor uniform, girl in white track jacket, girl in cream cardigan, different hairstyles, different hair colors, from behind, on left: girl with brown hair, (orange hair:0.5), high ponytail, orange scrunchie, white track jacket, in center: girl with black hair, very long straight hair reaching waist, sailor collar, on right: girl with (light purple hair:1.1), single braid, cream cardigan, from behind, standing beside hospital bed, curtain partially closed, hospital room, white sheets, window, afternoon light, sad, quiet, wide shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: true_ward (0.6)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_true_ward.png",
+   "init_denoise": 0.6
+  },
+  "ward_window_bobbypin": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, no humans, still life, close-up, hospital bedside table, single black bobby pin on table, hairpin, glass of water, window, winter, soft light, blurry background, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: ward_window_bobbypin (0.4)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_ward_window_bobbypin.png",
+   "init_denoise": 0.4
+  },
+  "ward_window_crane": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, no humans, still life, hospital room, bedside table next to hospital bed, single white paper crane on bedside table, window, winter, soft morning light, curtain, quiet, close-up",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, paper crane on bed, multiple paper cranes, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: ward_window_crane (0.4)",
+   "picked": "redo",
+   "note": "침대 위에 있는것보다 침대 옆 책상에 종이학이 놓여있는게 더 좋을듯 싶음",
+   "init": "cgpx4_ward_window_crane.png",
+   "init_denoise": 0.4
+  },
+  "ward_window_flowers": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_ward_window_flowers.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, no humans, still life, hospital room window sill, small flower vase, white flowers, window, winter, soft light, quiet",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: ward_window_flowers (0.4)",
+   "picked": "a"
+  },
+  "yeoreum_after_kiss": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, 1boy, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, kiss, side view, from side, holding open notebook up beside faces, notebook covering faces, ponytail, running track, spring, cherry blossoms, romantic, cowboy shot, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, male face, boy looking at viewer, side view of boy, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: yeoreum_after_kiss (0.4)",
+   "picked": "redo",
+   "note": "",
+   "init": "cgpx4_yeoreum_after_kiss.png",
+   "init_denoise": 0.4
+  },
+  "yeoreum_after_notebook": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_yeoreum_after_notebook.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, holding open notebook, showing notebook to viewer, spiral notebook, running track, spring, cherry blossoms, grin, looking at viewer, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: yeoreum_after_notebook (0.4)",
+   "picked": "a"
+  },
+  "yeoreum_first_here": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_yeoreum_first_here.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo focus, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, leaning on hospital bed, pov, pov hands, first-person view, lying in bed, hospital room, hospital bed, white sheets, window, curtain, morning light, out of breath, big smile, tears, close-up, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: yeoreum_first_here (0.4)",
+   "picked": "a"
+  },
+  "yeoreum_rain_track": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_yeoreum_rain_track.png",
+   "init_denoise": 0.5,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, white track jacket, zipped track jacket, high collar, wet hair, standing on running track, heavy rain, overcast, crying, smiling, looking up, wide shot, emotional, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin, see-through, wet shirt, bra, cleavage, t-shirt",
+   "desc": "CG 픽셀판 원본: yeoreum_rain_track (0.5)",
+   "picked": "a"
+  },
+  "yeoreum_stairs_confess": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "init": "cgpx4_yeoreum_stairs_confess_warm.png",
+   "init_denoise": 0.55,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, duffel coat, grey duffel coat, orange scarf, sleeves past fingers, standing on stairs, old school building stairs, sunset, warm orange sunlight, light on stairs, yellow flowers, holding hairpin, from below, blush, tears, holding chest, confession, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin, night, darkness",
+   "desc": "CG 픽셀판 원본: yeoreum_stairs_confess (0.55)",
+   "picked": "a"
+  },
+  "yeoreum_ward_door": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "seeds": [
+    11,
+    22
+   ],
+   "init": "cgpx4_yeoreum_ward_door.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, thick eyebrows, school uniform, white shirt, dark red neck ribbon, white track jacket, green plaid skirt, standing in front of door, hand on door, from behind, looking back over shoulder, hospital corridor, hospital room door, sliding door, blank name plate, linoleum floor, fluorescent light, tense, out of breath, cute, round face, large eyes, blush, pale skin",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, mature female, sharp face, long face, tan, dark skin",
+   "desc": "CG 픽셀판 원본: yeoreum_ward_door (0.4)",
+   "picked": "b"
+  }
+ }
+}

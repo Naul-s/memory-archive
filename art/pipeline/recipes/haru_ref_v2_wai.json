@@ -1,0 +1,54 @@
+{
+  "workflow": "workflows/wai_sdxl.json",
+  "out": "records/haru_ref/v2",
+  "jobs": [
+    {
+      "name": "wai_s11",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, black hair, very long hair, straight hair, blunt bangs, (single thin braid:1.1), side braid, small braid, (blue hair tie:0.7), blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, serafuku, white sailor shirt, short sleeves, navy blue sailor collar, white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, (three-quarter view:1.2), body turned slightly to the side, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, anime coloring, cel shading, (two-tone shading:1.1), hard shadows, clean lineart, thin lineart",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, (blue hair:1.3), (light blue hair:1.3), (aqua hair:1.3), multicolored hair, colored inner hair, two-tone hair, gradient hair, thick braid, twin braids, glasses, smile, open mouth, text, watermark, signature, logo, sketch, rough lines, monochrome, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 11
+    },
+    {
+      "name": "wai_s22",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, black hair, very long hair, straight hair, blunt bangs, (single thin braid:1.1), side braid, small braid, (blue hair tie:0.7), blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, serafuku, white sailor shirt, short sleeves, navy blue sailor collar, white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, (three-quarter view:1.2), body turned slightly to the side, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, anime coloring, cel shading, (two-tone shading:1.1), hard shadows, clean lineart, thin lineart",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, (blue hair:1.3), (light blue hair:1.3), (aqua hair:1.3), multicolored hair, colored inner hair, two-tone hair, gradient hair, thick braid, twin braids, glasses, smile, open mouth, text, watermark, signature, logo, sketch, rough lines, monochrome, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 22
+    },
+    {
+      "name": "wai_s33",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, black hair, very long hair, straight hair, blunt bangs, (single thin braid:1.1), side braid, small braid, (blue hair tie:0.7), blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, serafuku, white sailor shirt, short sleeves, navy blue sailor collar, white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, (three-quarter view:1.2), body turned slightly to the side, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, anime coloring, cel shading, (two-tone shading:1.1), hard shadows, clean lineart, thin lineart",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, (blue hair:1.3), (light blue hair:1.3), (aqua hair:1.3), multicolored hair, colored inner hair, two-tone hair, gradient hair, thick braid, twin braids, glasses, smile, open mouth, text, watermark, signature, logo, sketch, rough lines, monochrome, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 33
+    },
+    {
+      "name": "wai_s44",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, black hair, very long hair, straight hair, blunt bangs, (single thin braid:1.1), side braid, small braid, (blue hair tie:0.7), blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, serafuku, white sailor shirt, short sleeves, navy blue sailor collar, white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, (three-quarter view:1.2), body turned slightly to the side, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, anime coloring, cel shading, (two-tone shading:1.1), hard shadows, clean lineart, thin lineart",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, (blue hair:1.3), (light blue hair:1.3), (aqua hair:1.3), multicolored hair, colored inner hair, two-tone hair, gradient hair, thick braid, twin braids, glasses, smile, open mouth, text, watermark, signature, logo, sketch, rough lines, monochrome, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 44
+    },
+    {
+      "name": "wai_s55",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, black hair, very long hair, straight hair, blunt bangs, (single thin braid:1.1), side braid, small braid, (blue hair tie:0.7), blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, serafuku, white sailor shirt, short sleeves, navy blue sailor collar, white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, (three-quarter view:1.2), body turned slightly to the side, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, anime coloring, cel shading, (two-tone shading:1.1), hard shadows, clean lineart, thin lineart",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, (blue hair:1.3), (light blue hair:1.3), (aqua hair:1.3), multicolored hair, colored inner hair, two-tone hair, gradient hair, thick braid, twin braids, glasses, smile, open mouth, text, watermark, signature, logo, sketch, rough lines, monochrome, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 55
+    },
+    {
+      "name": "wai_s66",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, black hair, very long hair, straight hair, blunt bangs, (single thin braid:1.1), side braid, small braid, (blue hair tie:0.7), blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, serafuku, white sailor shirt, short sleeves, navy blue sailor collar, white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, (three-quarter view:1.2), body turned slightly to the side, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, anime coloring, cel shading, (two-tone shading:1.1), hard shadows, clean lineart, thin lineart",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, (blue hair:1.3), (light blue hair:1.3), (aqua hair:1.3), multicolored hair, colored inner hair, two-tone hair, gradient hair, thick braid, twin braids, glasses, smile, open mouth, text, watermark, signature, logo, sketch, rough lines, monochrome, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 66
+    }
+  ]
+}

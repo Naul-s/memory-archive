@@ -1,0 +1,38 @@
+{
+ "round": "cg_true_v12g",
+ "seed": 11,
+ "out": "records/cg/v12/faces",
+ "arms": {
+  "g2_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "init": "cgv12b_photo.png",
+   "init_denoise": 0.6,
+   "mask": "cgv12_mask_gae.png",
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, original, game cg, official art, night, summer festival, light purple hair, grey hair, long hair, swept bangs, hair over one eye, (purple eyes:1.2), half-closed eyes, gentle eyes, visible iris, mole under eye, round face, youthful, light smile, closed mouth, (blush:1.1), soft expression, grey sweater, looking at viewer, shiny hair, soft shading, detailed eyes, sparkling eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, nsfw, lowres, bad anatomy, chibi, loli, child, glasses, makeup, eyeliner, eyeshadow, (dark eyeshadow:1.2), thick eyelashes, closed eyes, black eyes, tired, sad, mature female, open mouth, blue eyes"
+  }
+ }
+}

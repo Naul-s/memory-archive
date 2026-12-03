@@ -1,0 +1,85 @@
+{
+  "round": "haru_v4",
+  "seed": 777,
+  "out": "records/haru_ref/v4",
+  "arms": {
+    "wai": {
+      "model": "wai",
+      "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, expressionless, closed mouth, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, cowboy shot, standing, three-quarter view, looking at viewer, white background, simple background, anime coloring, cel shading",
+      "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, colored background, chibi, loli, child, (blue hair:1.2), multicolored hair, gradient hair, twin braids, thick braid, glasses, smile, grin, open mouth, pink notebook, black notebook",
+      "wh": [
+        832,
+        1216
+      ],
+      "steps": 28,
+      "cfg": 6.0,
+      "sampler": "euler_ancestral",
+      "scheduler": "normal",
+      "seeds": [
+        11,
+        22,
+        33,
+        44
+      ],
+      "loras": [
+        [
+          "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+          0.6,
+          0.6
+        ]
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.4,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      }
+    },
+    "anima": {
+      "model": "anima",
+      "pos": "masterpiece, best quality, safe, highres, newest, year 2025, 1girl, solo, original, black hair, very long hair, straight hair, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, expressionless, closed mouth, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook, light blue notebook, spiral notebook, cowboy shot, standing, looking at viewer, white background, simple background. A quiet Japanese exchange student stands with her body turned slightly to the side in a three-quarter view, looking at the viewer with a calm, unreadable face. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Clean anime game illustration with crisp lineart and clear two-tone cel shading, bright clean colors.",
+      "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, border, frame, bad hands, extra fingers, nsfw, blue hair, twin braids, thick braid, glasses, smile, grey shirt",
+      "wh": [
+        1024,
+        1344
+      ],
+      "steps": 35,
+      "cfg": 4.5,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "hires": {
+        "scale": 1.5,
+        "denoise": 0.33,
+        "steps": 20
+      },
+      "face": {
+        "denoise": 0.35
+      }
+    },
+    "moss": {
+      "model": "moss",
+      "pos": "A clean Japanese anime game character illustration of a cute 16-year-old schoolgirl, the kind of polished standing art used in a romance visual novel. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful round face with large anime eyes and two bright catchlights. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Crisp clean lineart, clear two-tone anime cel shading with hard shadow edges, soft limited palette, plain pure white background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_meta_note": "WAI-illustrious-SDXL v17 (Illustrious 병합, Civitai 표기상 생성물 상업 이용 허용, FAIPL-1.0-SD 검토 필요). 28 steps cfg 5 euler_ancestral -> latent x1.333 -> 20 steps denoise 0.45",
+  "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": "WAI-Nsfw-Illustrious-17.safetensors"}},
+  "4": {"class_type": "CLIPTextEncode", "inputs": {"text": "__POS__", "clip": ["1", 1]}},
+  "5": {"class_type": "CLIPTextEncode", "inputs": {"text": "__NEG__", "clip": ["1", 1]}},
+  "6": {"class_type": "EmptyLatentImage", "inputs": {"width": "__W__", "height": "__H__", "batch_size": 1}},
+  "7": {"class_type": "KSampler", "inputs": {"model": ["1", 0], "seed": "__SEED__", "steps": 28, "cfg": 5.0, "sampler_name": "euler_ancestral", "scheduler": "normal", "positive": ["4", 0], "negative": ["5", 0], "latent_image": ["6", 0], "denoise": 1.0}},
+  "11": {"class_type": "LatentUpscaleBy", "inputs": {"samples": ["7", 0], "upscale_method": "nearest-exact", "scale_by": 1.3333}},
+  "12": {"class_type": "KSampler", "inputs": {"model": ["1", 0], "seed": "__SEED__", "steps": 20, "cfg": 5.0, "sampler_name": "euler_ancestral", "scheduler": "normal", "positive": ["4", 0], "negative": ["5", 0], "latent_image": ["11", 0], "denoise": 0.45}},
+  "8": {"class_type": "VAEDecode", "inputs": {"samples": ["12", 0], "vae": ["1", 2]}},
+  "9": {"class_type": "SaveImage", "inputs": {"images": ["8", 0], "filename_prefix": "__PREFIX__"}}
+}

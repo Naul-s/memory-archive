@@ -1,0 +1,123 @@
+{
+ "round": "cg_true_v11pw",
+ "seed": 11,
+ "out": "records/cg/v11/photo",
+ "arms": {
+  "photo_66_45": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "init": "cgv11_photo_66.png",
+   "init_denoise": 0.45,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, summer festival, night, paper lanterns, camera on tripod, girl on left: brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, white shirt, short sleeves, red neck ribbon, laughing, peace sign, girl in center: black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, cream sweater, short sleeves, light blue skirt, shy smile, girl on right: light purple hair, grey hair, long hair, hair over one eye, single braid over shoulder, half-closed eyes, grey sweater, gentle smile, blush, looking at viewer, shiny hair, soft shading, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, 1boy, dark skin, (star-shaped pupils:1.3), (symbol-shaped pupils:1.3), flat color, anime screenshot, crossed arms, hugging each other"
+  },
+  "photo_66_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "init": "cgv11_photo_66.png",
+   "init_denoise": 0.55,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, summer festival, night, paper lanterns, camera on tripod, girl on left: brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, white shirt, short sleeves, red neck ribbon, laughing, peace sign, girl in center: black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, cream sweater, short sleeves, light blue skirt, shy smile, girl on right: light purple hair, grey hair, long hair, hair over one eye, single braid over shoulder, half-closed eyes, grey sweater, gentle smile, blush, looking at viewer, shiny hair, soft shading, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, 1boy, dark skin, (star-shaped pupils:1.3), (symbol-shaped pupils:1.3), flat color, anime screenshot, crossed arms, hugging each other"
+  },
+  "photo_22_45": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "init": "cgv11_photo_22.png",
+   "init_denoise": 0.45,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, summer festival, night, paper lanterns, camera on tripod, girl on left: brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, white shirt, short sleeves, red neck ribbon, laughing, peace sign, girl in center: black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, cream sweater, short sleeves, light blue skirt, shy smile, girl on right: light purple hair, grey hair, long hair, hair over one eye, single braid over shoulder, half-closed eyes, grey sweater, gentle smile, blush, looking at viewer, shiny hair, soft shading, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, 1boy, dark skin, (star-shaped pupils:1.3), (symbol-shaped pupils:1.3), flat color, anime screenshot, crossed arms, hugging each other"
+  },
+  "photo_22_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.4
+   },
+   "init": "cgv11_photo_22.png",
+   "init_denoise": 0.55,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, summer festival, night, paper lanterns, camera on tripod, girl on left: brown hair, chestnut hair, high ponytail, orange scrunchie, brown eyes, white shirt, short sleeves, red neck ribbon, laughing, peace sign, girl in center: black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, cream sweater, short sleeves, light blue skirt, shy smile, girl on right: light purple hair, grey hair, long hair, hair over one eye, single braid over shoulder, half-closed eyes, grey sweater, gentle smile, blush, looking at viewer, shiny hair, soft shading, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, 1boy, dark skin, (star-shaped pupils:1.3), (symbol-shaped pupils:1.3), flat color, anime screenshot, crossed arms, hugging each other"
+  }
+ }
+}

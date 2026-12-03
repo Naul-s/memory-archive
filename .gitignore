@@ -1,0 +1,66 @@
+# ── 작업 결과물·내려받은 파일 (이미지·소리 원본, 크고 공개하지 않음) ──
+/records/
+/_downloads/
+/Logs/
+/reports/
+/research_notes/
+
+# ── 개인 PC 경로가 들어 있는 실행 설정 ──
+/.claude/launch.json
+/.claude/settings.local.json
+.env
+.env.*
+
+# ── 그림·소리·글꼴 에셋 (저장소에는 코드와 원고만) ──
+/game/Assets/Resources/Art/
+/game/Assets/Resources/Art.meta
+/game/Assets/Resources/Audio/
+/game/Assets/Resources/Audio.meta
+/game/Assets/Resources/Fonts/
+/game/Assets/Resources/Fonts.meta
+/game/Assets/Fonts/
+/game/Assets/Fonts.meta
+/game/Assets/TextMesh Pro/
+/game/Assets/TextMesh Pro.meta
+*.png
+*.png.meta
+*.jpg
+*.jpg.meta
+*.jpeg
+*.webp
+*.gif
+*.psd
+*.aseprite
+*.ase
+*.wav
+*.wav.meta
+*.mp3
+*.mp3.meta
+*.ogg
+*.ogg.meta
+*.ttf
+*.ttf.meta
+*.otf
+*.safetensors
+*.ckpt
+*.zip
+
+# ── Python ──
+__pycache__/
+*.pyc
+
+# ── OS·편집기 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 미리보기 그림이 박힌 Unity 장면 템플릿 (3.8MB, 기본 제공물)
+/game/Assets/Settings/Lit2DSceneTemplate.scenetemplate
+/game/Assets/Settings/Lit2DSceneTemplate.scenetemplate.meta
+
+# ── 기획 파일 (반전·엔딩 설정이 들어 있어 공개하지 않음, 2026-12-03 사용자) ──
+/docs/
+/CLAUDE.md
+/.claude/

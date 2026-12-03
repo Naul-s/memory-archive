@@ -1,0 +1,38 @@
+{
+ "round": "cg_px_v2",
+ "seed": 11,
+ "out": "records/cg/v2/wai",
+ "arms": {
+  "gaeul_blackout_dark": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22,
+    33
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgpx_gaeul_blackout_dark.png",
+   "init_denoise": 0.45,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo focus, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, close-up, holding hands, pov, pov hands, first-person view, sleeves past fingers, library, bookshelves, blackout, power outage, dark room, darkness, dim lighting, night, low light, flashlight on floor, faint light from below, faint light on face, dark window, looking down, blush",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, dirty face, facial mark, stain on face, white liquid, tears, face paint, sunlight, window light, light rays, sunbeam, light shafts, bright, glowing window, daylight, lamp, lens flare",
+   "desc": "가을 정전 어둡게 (미리 어둡게 칠한 그림에서 img2img 0.45)"
+  }
+ }
+}

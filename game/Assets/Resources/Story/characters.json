@@ -1,0 +1,147 @@
+{
+  "_comment": "인물 수첩 (UI/PeopleView.cs). notes의 when: 빈칸=늘, ch2=2장 이후, route:haru=그 루트에 들어간 뒤, clear:haru=해피 엔딩 뒤, end:T=그 엔딩 뒤, scene:knot=그 장면을 지난 뒤. 원고에 나온 사실만 적고, 분실의 규칙은 설명하지 않는다.",
+  "chars": [
+    {
+      "id": "haru",
+      "name": "미즈키 하루",
+      "role": "일본 자매학교에서 온 교환학생",
+      "color": "#3F78B5",
+      "heroine": true,
+      "profile": [
+        "학년|2학년, 1년 교환학생",
+        "생일|4월 3일",
+        "좋아하는 것|삼각김밥, 바다 소리, 단어장",
+        "싫어하는 것|전화 통화, 큰 소리"
+      ],
+      "items": ["wordbook_haru", "paper_cranes", "crane_single", "coupon_snackbar", "sea_note", "photo_10y", "empty_envelope", "wordbook_lastpage", "memo_return_date", "samgak_gimbap"],
+      "notes": [
+        { "when": "", "text": "3월에 우리 반에 왔다. 혼자 일본 학교의 세일러복을 입는다." },
+        { "when": "", "text": "한국말은 단어로 끊어서 한다. 놀라거나 진심일 때는 일본말이 먼저 나온다." },
+        { "when": "", "text": "시장 골목 분식집에서 홈스테이를 한다. 할머니 말로는 일곱 살 때도 이 동네에 있었다." },
+        { "when": "", "text": "처음 보는 나한테 일본말로 뭐라고 하고는, 기억 없냐고 물었다." },
+        { "when": "scene:ch2_11_return", "text": "잃어버린 것: 말 한마디. 분실 신고는 접수되지 않았다." },
+        { "when": "route:haru", "text": "찾는 말은 10년 전의 약속이다. 하루는 그 약속을 한 남자아이가 나라고 믿는다." },
+        { "when": "route:haru", "text": "선반 안쪽의 종이학 상자는 하루의 것이었다. 날개마다 일곱 살 하루의 글씨가 있다." },
+        { "when": "route:haru", "text": "환상은 글씨를 쓰지 않는다고 했다. 장부를 읽고 남기로 했다." },
+        { "when": "clear:haru", "text": "「알아볼게」 한 번은 끝까지 돌려주었다." }
+      ]
+    },
+    {
+      "id": "yeoreum",
+      "name": "강여름",
+      "role": "우리 반 반장. 육상부",
+      "color": "#C8641E",
+      "heroine": true,
+      "profile": [
+        "학년|2학년, 반장",
+        "생일|7월 21일",
+        "좋아하는 것|400m, 떡볶이, 이름 외우기",
+        "싫어하는 것|혼자 밥 먹기, 비 오는 날의 트랙"
+      ],
+      "items": ["nametag_pe", "headband_orange", "keyring_shoe", "hairpins_card", "baton", "eraser_unused", "birthday_cards", "shoelace_orange", "sunflower_snack", "hairpin_half", "hairpin_half_b", "bobby_pin", "name_notebook", "news_feature", "warm_can", "hairpin_fixed"],
+      "notes": [
+        { "when": "", "text": "반 아이들 이름을 전부 외운다. 누구한테든 먼저 말을 건다." },
+        { "when": "", "text": "처음 말을 섞은 날, 우리 어디서 본 적 있지 않냐고 물었다." },
+        { "when": "", "text": "앞머리를 실핀 하나로 대충 고정하고 다닌다." },
+        { "when": "ch2", "text": "이름 외우기 노트의 첫 장 첫 칸에 지우개로 지운 자국이 있다." },
+        { "when": "scene:ch2_11_return", "text": "잃어버린 것: 해바라기 머리핀. 누가 줬는지 모른다. 찾는 사람 있음." },
+        { "when": "route:yeoreum", "text": "작년 계주에서 반장은 세 번째 주자였다. 마지막 주자가 누구였는지는 모른다." },
+        { "when": "route:yeoreum", "text": "작년 겨울 시립병원 5층에 병문안 편지를 들고 갔었다. 반장은 그 일을 기억하지 못한다." },
+        { "when": "route:yeoreum", "text": "이유도 모르고 미안해한다. 그래서 실핀으로 버티는 걸 그만두기로 했다." },
+        { "when": "clear:yeoreum", "text": "「이번엔 내가 먼저」 한 번은 끝까지 돌려주었다." }
+      ]
+    },
+    {
+      "id": "gaeul",
+      "name": "백가을",
+      "role": "3학년 도서위원장. 유실물 보관함 전 당번",
+      "color": "#7A5EA8",
+      "heroine": true,
+      "profile": [
+        "학년|3학년, 도서위원장",
+        "생일|10월 30일",
+        "좋아하는 것|손글씨 일기, 비 오는 날의 도서실, 홍차",
+        "싫어하는 것|계단, 사진 찍히기"
+      ],
+      "items": ["library_book", "ledger_last_fall", "leaf_hairtie", "leaf_bookmark", "flashlight", "notebook_winter", "notebook_this_year", "notebook_new"],
+      "notes": [
+        { "when": "", "text": "매일 수첩에 그날 일을 적는다. 기록하지 않은 일은 없었던 일이 된다고 한다." },
+        { "when": "", "text": "농담을 진지한 얼굴로 한다. 농담이라고 말해 주지 않으면 끝까지 모른다." },
+        { "when": "", "text": "나를 당번 군이라고 부른다. 보관함 일은 원래 선배가 하던 것이다." },
+        { "when": "scene:ch2_11_return", "text": "잃어버린 것: 지난겨울의 수첩. 잃어버렸다는 기록조차 없다." },
+        { "when": "route:gaeul", "text": "중학교 때부터 수첩이 한 권도 빠진 적 없는데, 지난겨울 것만 없다." },
+        { "when": "route:gaeul", "text": "계단을 무서워한다. 그날 계단에서 누가 자기를 밀었다고 했다." },
+        { "when": "route:gaeul", "text": "책에 낙엽을 끼우는 버릇은 누군가를 따라 한 것이었다." },
+        { "when": "clear:gaeul", "text": "「첫 장」 한 번은 끝까지 돌려주었다." }
+      ]
+    },
+    {
+      "id": "bori",
+      "name": "보리",
+      "role": "구관에 사는 고양이",
+      "color": "#B87A2E",
+      "heroine": false,
+      "profile": [
+        "사는 곳|구관 유실물 보관함 근처",
+        "좋아하는 것|접수대 끝자리 의자",
+        "버릇|선반 위 물건 떨어뜨리기"
+      ],
+      "items": [],
+      "notes": [
+        { "when": "", "text": "누가 붙였는지 이름은 보리. 나를 본다. 정확히는 내 손에 뭐가 들려 있는지를 본다." },
+        { "when": "", "text": "쓰다듬으면 좋아한다. 대사가 넘어가지는 않는다." },
+        { "when": "route:true", "text": "막아 둔 구관 계단 밑 틈을 늘 들여다본다. 그걸 알아챈 건 하루뿐이었다." }
+      ]
+    },
+    {
+      "id": "teacher",
+      "name": "최 선생님",
+      "role": "우리 반 담임",
+      "color": "#4E6E4A",
+      "heroine": false,
+      "profile": [
+        "맡은 반|2학년 4반 담임"
+      ],
+      "items": [],
+      "notes": [
+        { "when": "", "text": "출석을 부를 때마다 출석부에 한 줄이 남는다고 이상해한다. 그리고 금방 잊는다." },
+        { "when": "", "text": "나를 보지 못한다." },
+        { "when": "route:yeoreum", "text": "우리 반에 장기 결석계가 한 장 있다는 건 기억했다. 누구 것인지는 기억하지 못했다." }
+      ]
+    },
+    {
+      "id": "grandma",
+      "name": "분식집 할머니",
+      "role": "하루가 홈스테이를 하는 분식집 주인",
+      "color": "#A0453A",
+      "heroine": false,
+      "profile": [
+        "가게|시장 골목 안쪽, 간판 글자가 반쯤 벗겨진 분식집",
+        "말투|남해안 사투리"
+      ],
+      "items": [],
+      "notes": [
+        { "when": "", "text": "하루를 일곱 살 때부터 안다. 10년 전 하루와 같이 다니던 남자아이도 기억한다." },
+        { "when": "", "text": "눈앞의 나는 보지 못한다. 눈길이 나를 지나 골목으로 나간다." },
+        { "when": "route:haru", "text": "다락을 치우다 10년 전 사진이 든 봉투를 찾아 주었다." }
+      ]
+    },
+    {
+      "id": "mom",
+      "name": "어머니",
+      "role": "시립병원 5층 병실을 지키는 사람",
+      "color": "#6E5A7E",
+      "heroine": false,
+      "profile": [
+        "자주 있는 곳|시립병원 5층"
+      ],
+      "items": [],
+      "notes": [
+        { "when": "", "text": "병실의 꽃을 자주 바꾼다. 지난번 꽃은 사흘도 못 갔다고 했다." },
+        { "when": "", "text": "나를 보지 못한다. 내가 선 자리는 그냥 복도다." },
+        { "when": "route:yeoreum", "text": "작년 겨울 편지를 들고 왔던 반장을 기억했다." },
+        { "when": "route:true", "text": "이월분 서랍의 회색 손뜨개 목도리는 어머니가 뜬 것이었다." }
+      ]
+    }
+  ]
+}

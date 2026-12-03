@@ -1,0 +1,38 @@
+{
+  "workflow": "workflows/wai_sdxl.json",
+  "out": "records/haru_ref/v1",
+  "jobs": [
+    {
+      "name": "wai_s101",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, 17 years old, very long hair, black hair, straight hair, blunt bangs, hair over shoulders, single thin braid on right side, light blue hair tie, blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, calm, serafuku, white sailor shirt, navy blue sailor collar, two white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, shoulders slightly raised, three-quarter view, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, flat color, cel shading, two-tone shading, clean thin lineart, colored lineart, limited palette",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, glasses, smile, open mouth, text, watermark, signature, logo, gradient background, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 101
+    },
+    {
+      "name": "wai_s202",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, 17 years old, very long hair, black hair, straight hair, blunt bangs, hair over shoulders, single thin braid on right side, light blue hair tie, blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, calm, serafuku, white sailor shirt, navy blue sailor collar, two white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, shoulders slightly raised, three-quarter view, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, flat color, cel shading, two-tone shading, clean thin lineart, colored lineart, limited palette",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, glasses, smile, open mouth, text, watermark, signature, logo, gradient background, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 202
+    },
+    {
+      "name": "wai_s303",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, 17 years old, very long hair, black hair, straight hair, blunt bangs, hair over shoulders, single thin braid on right side, light blue hair tie, blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, calm, serafuku, white sailor shirt, navy blue sailor collar, two white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, shoulders slightly raised, three-quarter view, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, flat color, cel shading, two-tone shading, clean thin lineart, colored lineart, limited palette",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, glasses, smile, open mouth, text, watermark, signature, logo, gradient background, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 303
+    },
+    {
+      "name": "wai_s404",
+      "pos": "masterpiece, best quality, amazing quality, 1girl, solo, high school girl, 17 years old, very long hair, black hair, straight hair, blunt bangs, hair over shoulders, single thin braid on right side, light blue hair tie, blue-grey eyes, slightly droopy eyes, thin eyebrows, small mouth, expressionless, calm, serafuku, white sailor shirt, navy blue sailor collar, two white stripes on collar, light blue neckerchief, navy pleated skirt, holding small notebook with both hands in front of chest, shoulders slightly raised, three-quarter view, head tilt, looking at viewer, cowboy shot, standing, simple background, white background, flat color, cel shading, two-tone shading, clean thin lineart, colored lineart, limited palette",
+      "neg": "nsfw, nude, cleavage, underwear, lowres, worst quality, bad quality, bad anatomy, bad hands, extra fingers, glasses, smile, open mouth, text, watermark, signature, logo, gradient background, realistic, 3d, blurry, multiple views",
+      "w": 832,
+      "h": 1216,
+      "seed": 404
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+ "round": "cg_px_v1",
+ "seed": 11,
+ "out": "records/cg/v1/wai",
+ "arms": {
+  "haru_cranes": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgpx_haru_cranes.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, sitting at counter, unfolding paper crane, many paper cranes, origami cranes piled on counter, lost and found room, old school building, wooden shelves, cardboard boxes, reception counter, wooden floor, evening, warm lamp light, upper body, looking down, gentle smile",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: haru_cranes (img2img 0.40)"
+  },
+  "haru_sea_cry": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgpx_haru_sea_cry.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, blue eyes, star-shaped pupils, sparkling eyes, serafuku, white shirt, blue sailor collar, light blue neckerchief, blue pleated skirt, crying, tears, standing on breakwater, concrete pier, autumn sea, sunset, wind, hair blowing, from side, wide shot, emotional",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: haru_sea_cry (img2img 0.40)"
+  },
+  "yeoreum_baton_hand": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgpx_yeoreum_baton_hand.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, brown hair, (orange hair:0.5), auburn hair, high ponytail, long hair, swept bangs, hairclip, orange scrunchie, amber eyes, orange eyes, thick eyebrows, gym uniform, white t-shirt, track jacket tied around waist, running toward viewer, holding one red baton in right hand, outstretched arm, empty left hand, pov, pov hands, first-person view, reaching hand, running track, sports festival, sunny, motion blur, dynamic angle, determined",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, multiple girls, twins, streaked hair, colored inner hair, holding two batons, multiple batons, baton in both hands, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: yeoreum_baton_hand (img2img 0.40)"
+  },
+  "gaeul_blackout_hand": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgpx_gaeul_blackout_hand.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo focus, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, close-up, holding hands, pov, pov hands, first-person view, sleeves past fingers, library, bookshelves, blackout, darkness, flashlight on floor, faint light on face, looking down, blush",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands, dirty face, facial mark, stain on face, white liquid, tears, face paint",
+   "desc": "CG 픽셀판 원본: gaeul_blackout_hand (img2img 0.40)"
+  },
+  "gaeul_bookmark_window": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11,
+    22
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.25
+   },
+   "init": "cgpx_gaeul_bookmark_window.png",
+   "init_denoise": 0.4,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, 1girl, solo, (light purple hair:1.1), lavender hair, grey hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, sitting by window, library, holding maple leaf bookmark, red maple leaf, autumn, autumn leaves outside, warm afternoon light, looking at viewer, slight smile, upper body",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, speech bubble, multiple views, border, chibi, loli, child, glasses, (blue hair:1.2), multicolored hair, twin braids, 2girls, multiple girls, twins, streaked hair, colored inner hair, gradient, soft shading, glossy, detailed hair strands",
+   "desc": "CG 픽셀판 원본: gaeul_bookmark_window (img2img 0.40)"
+  }
+ }
+}

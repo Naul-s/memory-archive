@@ -1,0 +1,25 @@
+{
+ "round": "cg_true_v6c",
+ "seed": 33,
+ "out": "records/cg/v6/parts",
+ "arms": {
+  "bg_name": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    33,
+    44
+   ],
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, original, game cg, official art, scenery, no humans, anime coloring, cel shading, indoors, lost and found room interior at night, wooden shelves with cardboard boxes, wooden reception counter, large window, snow falling outside window, moonlight through window, dark blue night, dim",
+   "neg": "bad quality, worst quality, nsfw, lowres, text, watermark, 1girl, 1boy, people, person",
+   "desc": "배경 name"
+  }
+ }
+}

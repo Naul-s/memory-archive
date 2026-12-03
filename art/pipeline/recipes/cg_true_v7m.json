@@ -1,0 +1,215 @@
+{
+ "round": "cg_true_v7m",
+ "seed": 11,
+ "out": "records/cg/v7/merge",
+ "arms": {
+  "true7_wake_30": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_wake.png",
+   "init_denoise": 0.3,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, from below, three girls leaning over viewer, looking down at viewer, girl on left: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, tears of joy, smile, blush, hospital ceiling, morning light, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 wake v7 녹이기 0.3"
+  },
+  "true7_wake_38": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_wake.png",
+   "init_denoise": 0.38,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, from below, three girls leaning over viewer, looking down at viewer, girl on left: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, tears of joy, smile, blush, hospital ceiling, morning light, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 wake v7 녹이기 0.38"
+  },
+  "true7_together_30": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_together.png",
+   "init_denoise": 0.3,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls standing side by side behind wooden counter, papers lying on counter, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, lost and found room, cardboard boxes, evening sunlight, looking at viewer, upper body, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy, holding paper",
+   "desc": "진 together v7 녹이기 0.3"
+  },
+  "true7_together_38": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_together.png",
+   "init_denoise": 0.38,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls standing side by side behind wooden counter, papers lying on counter, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, lost and found room, cardboard boxes, evening sunlight, looking at viewer, upper body, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy, holding paper",
+   "desc": "진 together v7 녹이기 0.38"
+  },
+  "true7_name_30": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_name.png",
+   "init_denoise": 0.3,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, girl in center front: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, navy duffel coat, white scarf, hands clasped at chest, crying, smile, calling out, girl on left behind: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, orange scarf, girl on right behind: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, light purple scarf, tears, smile, lost and found room at night, window, upper body, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 name v7 녹이기 0.3"
+  },
+  "true7_name_38": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_name.png",
+   "init_denoise": 0.38,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, girl in center front: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, navy duffel coat, white scarf, hands clasped at chest, crying, smile, calling out, girl on left behind: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, orange scarf, girl on right behind: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, light purple scarf, tears, smile, lost and found room at night, window, upper body, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 name v7 녹이기 0.38"
+  },
+  "true7_photo_30": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_photo.png",
+   "init_denoise": 0.3,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, group photo, 1boy, boy in center from behind, back view, faceless male, white shirt, girl leaning on boy's shoulder: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white shirt, peace sign, wink, laughing, girl on right: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, smile, girl on far left: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, hands near mouth, laughing, summer festival, night, paper lanterns, cowboy shot, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, male face, boy looking at viewer",
+   "desc": "진 photo v7 녹이기 0.3"
+  },
+  "true7_photo_38": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "init": "cgv7_photo.png",
+   "init_denoise": 0.38,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, group photo, 1boy, boy in center from behind, back view, faceless male, white shirt, girl leaning on boy's shoulder: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white shirt, peace sign, wink, laughing, girl on right: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, smile, girl on far left: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, hands near mouth, laughing, summer festival, night, paper lanterns, cowboy shot, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, male face, boy looking at viewer",
+   "desc": "진 photo v7 녹이기 0.38"
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "round": "cg_true_v8w",
+ "seed": 11,
+ "out": "records/cg/v8/wai",
+ "arms": {
+  "w_wake_22": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_wake_22.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, from below, three girls leaning over viewer, looking down at viewer, girl on left: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, tears of joy, smile, blush, hospital ceiling, morning light, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 wake: Anima s22를 WAI로 다듬기 0.42"
+  },
+  "w_wake_44": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_wake_44.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, pov, from below, three girls leaning over viewer, looking down at viewer, girl on left: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, tears of joy, smile, blush, hospital ceiling, morning light, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 wake: Anima s44를 WAI로 다듬기 0.42"
+  },
+  "w_together_33": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_together_33.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls standing side by side behind wooden counter, papers on counter, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, lost and found room, cardboard boxes, evening sunlight, looking at viewer, upper body, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 together: Anima s33를 WAI로 다듬기 0.42"
+  },
+  "w_together_44": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_together_44.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls standing side by side behind wooden counter, papers on counter, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, lost and found room, cardboard boxes, evening sunlight, looking at viewer, upper body, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 together: Anima s44를 WAI로 다듬기 0.42"
+  },
+  "w_together_22": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_together_22.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls standing side by side behind wooden counter, papers on counter, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white track jacket, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, lost and found room, cardboard boxes, evening sunlight, looking at viewer, upper body, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 together: Anima s22를 WAI로 다듬기 0.42"
+  },
+  "w_name_22": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_name_22.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls, navy duffel coats, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, white scarf, hands clasped at chest, crying, smile, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, orange scarf, crying, smile, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, lavender scarf, smile, snow, night, upper body, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 name: Anima s22를 WAI로 다듬기 0.42"
+  },
+  "w_name_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_name_55.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, three girls, navy duffel coats, girl in center: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, white scarf, hands clasped at chest, crying, smile, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, orange scarf, crying, smile, girl on right: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, lavender scarf, smile, snow, night, upper body, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, 1boy",
+   "desc": "진 name: Anima s55를 WAI로 다듬기 0.42"
+  },
+  "w_photo_55": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_photo_55.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, 1boy, boy in center from behind, back view, faceless male, white shirt, summer festival, night, paper lanterns, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white shirt, peace sign, laughing, girl on right: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl behind: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, smile, blush, cowboy shot, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, male face, boy looking at viewer, 4girls",
+   "desc": "진 photo: Anima s55를 WAI로 다듬기 0.42"
+  },
+  "w_photo_66": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_photo_66.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, 1boy, boy in center from behind, back view, faceless male, white shirt, summer festival, night, paper lanterns, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white shirt, peace sign, laughing, girl on right: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl behind: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, smile, blush, cowboy shot, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, male face, boy looking at viewer, 4girls",
+   "desc": "진 photo: Anima s66를 WAI로 다듬기 0.42"
+  },
+  "w_photo_44": {
+   "model": "wai",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.5,
+     0.5
+    ]
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "init": "cgv8_photo_44.png",
+   "init_denoise": 0.42,
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 3girls, multiple girls, original, game cg, official art, 1boy, boy in center from behind, back view, faceless male, white shirt, summer festival, night, paper lanterns, girl on left: girl with brown hair, high ponytail, orange scrunchie, x hair ornament, brown eyes, white shirt, peace sign, laughing, girl on right: girl with black hair, very long straight hair, hime cut, blunt bangs, single side braid, blue eyes, star-shaped pupils, serafuku, girl behind: girl with light purple hair, grey hair, hair over one eye, single braid over shoulder, half-closed eyes, purple eyes, cream cardigan, smile, blush, cowboy shot, anime coloring, cel shading, clean lineart, shiny hair, detailed eyes",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, 4girls, gradient, soft shading, glossy, (blue hair:1.2), red hair, orange hair, white hair, pink hair, dark skin, grey background, male face, boy looking at viewer, 4girls",
+   "desc": "진 photo: Anima s44를 WAI로 다듬기 0.42"
+  }
+ }
+}

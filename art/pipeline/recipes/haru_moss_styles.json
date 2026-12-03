@@ -1,0 +1,151 @@
+{
+  "round": "haru_moss_styles",
+  "seed": 11,
+  "out": "records/haru_ref/moss_styles",
+  "arms": {
+    "s1_clean": {
+      "model": "moss",
+      "pos": "A clean Japanese anime game character illustration of a cute 16-year-old schoolgirl, polished standing art for a romance visual novel. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful round face with large anime eyes and two bright catchlights. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Crisp clean black lineart, clear two-tone anime cel shading with hard shadow edges, soft limited palette. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s2_colorline": {
+      "model": "moss",
+      "pos": "A charming Japanese subculture-style character illustration of a cute 16-year-old schoolgirl, the kind seen on a doujin game cover. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful face with large expressive eyes, small blush on the cheeks. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Thin colored lineart in dark warm brown instead of black, flat colors with only two or three tones per material, crisp hard-edged cel shadows, slightly muted pastel palette with one blue accent, small manga-style symbols are not needed. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s3_retro90s": {
+      "model": "moss",
+      "pos": "A 1990s retro TV anime cel-style character illustration of a 16-year-old schoolgirl, like a vintage anime key visual. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Classic 90s anime face with sharp chin, large glossy eyes with simple highlights. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Bold clean outlines, flat hand-painted cel colors, single hard shadow tone, slightly warm muted color palette. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s4_gacha": {
+      "model": "moss",
+      "pos": "A modern mobile gacha game character art of a cute 16-year-old schoolgirl, polished official character splash illustration. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful face with large detailed eyes, layered iris gradients and sparkling highlights. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Refined lineart, rich soft shading with glossy hair highlights, subtle rim light, vivid clean colors. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s5_pastel": {
+      "model": "moss",
+      "pos": "A soft, airy light-novel illustration of a cute 16-year-old schoolgirl, gentle and delicate mood. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful face with large gentle eyes and soft blush. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Very thin delicate lineart, light pastel colors, soft watercolor-like gradient shading, bright and airy overall tone. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s6_bold": {
+      "model": "moss",
+      "pos": "A bold, graphic anime character illustration of a cute 16-year-old schoolgirl, designed to read clearly at small sizes. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful face with large simple eyes and one strong highlight each. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Thick uniform outlines, completely flat cel colors with exactly one hard shadow tone per material, high contrast, very simple large color shapes, no gradients, no texture. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s7_galge": {
+      "model": "moss",
+      "pos": "A 2010s Japanese bishoujo visual novel character sprite of a cute 16-year-old schoolgirl, classic galge standing art. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Round moe face with very large eyes, big glossy highlights, small nose and mouth. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Clean thin lineart, soft airbrushed gradient shading on hair and skin, gentle glossy hair shine, warm soft colors. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    },
+    "s8_webtoon": {
+      "model": "moss",
+      "pos": "A modern Korean webtoon-style character illustration of a cute 16-year-old schoolgirl, clean digital comic look. She stands shown from mid-thigh up with her whole body clearly turned about forty-five degrees to her left in a three-quarter view, her face also in three-quarter view, eyes looking back at the viewer with a calm, quiet, expressionless face and a small closed mouth. Youthful slim face with large clear eyes, natural proportions. Her waist-length black hair is perfectly straight, with neat straight-cut bangs just below the eyebrows and one thin braid falling beside her right cheek, tied with a tiny pale blue hair tie. Blue-grey eyes with slightly drooping outer corners, thin straight eyebrows, a small mouth. She wears a Japanese sailor uniform: bright white long-sleeved blouse, navy sailor collar with white stripes, a light blue neckerchief and a navy pleated skirt. She holds a small faded light-blue spiral notebook to her chest with both hands. Clean smooth lineart, simple soft cel shading, fresh bright colors with cool tones, minimal texture. Plain flat light grey background, no text.",
+      "neg": "nsfw, worst quality, bad anatomy, watermark, jpeg artifact, realistic, photo, 3d, mature face, text",
+      "wh": [
+        1152,
+        1536
+      ],
+      "steps": 50,
+      "cfg": 3.0,
+      "sampler": "er_sde",
+      "scheduler": "simple",
+      "slg": true,
+      "seeds": [
+        11,
+        22
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "round": "chars_v1b",
+ "seed": 55,
+ "out": "records/chars/v1/src",
+ "arms": {
+  "yeoreum2": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    55,
+    66,
+    77,
+    88,
+    99,
+    110
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), light blush, school uniform, white shirt, collared shirt, dark red neck ribbon, open jacket, white track jacket, green stripes, green plaid skirt, pleated skirt, hand on hip, smile, open mouth, blush, shiny hair, game cg, official art, cowboy shot, standing, facing viewer, looking at viewer, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, blonde hair, red hair, dark skin, dark-skinned female"
+  }
+ }
+}

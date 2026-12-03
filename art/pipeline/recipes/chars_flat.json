@@ -1,0 +1,61 @@
+{
+ "round": "chars_flat",
+ "seed": 74,
+ "out": "records/chars/v2/src",
+ "arms": {
+  "haru_flat": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    74,
+    96,
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, arms at sides, light smile, closed mouth, official art, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, cowboy shot, standing, facing viewer, looking at viewer, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, (blue hair:1.2), multicolored hair, twin braids, thick braid, holding, gradient, soft shading, shiny hair, glossy, detailed hair strands, blush stickers, sketch lines"
+  },
+  "yeoreum_flat": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    66
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), light blush, school uniform, white shirt, collared shirt, dark red neck ribbon, open jacket, white track jacket, green stripes, green plaid skirt, pleated skirt, hand on hip, smile, open mouth, blush, official art, flat color, cel shading, thick outlines, clean lineart, simple coloring, two-tone shading, cowboy shot, standing, facing viewer, looking at viewer, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, blonde hair, red hair, dark skin, dark-skinned female, gradient, soft shading, shiny hair, glossy, detailed hair strands, sketch lines"
+  }
+ }
+}

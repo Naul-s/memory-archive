@@ -1,0 +1,25 @@
+{
+    "name": "PixelVN.PlayTests",
+    "rootNamespace": "PixelVN.PlayTests",
+    "references": [
+        "PixelVN.Core",
+        "PixelVN.Runtime",
+        "Ink-Libraries",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

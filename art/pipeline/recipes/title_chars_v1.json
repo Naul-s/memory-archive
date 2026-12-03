@@ -1,0 +1,94 @@
+{
+ "round": "title_chars_v1",
+ "seed": 96,
+ "out": "records/title/chars_v1",
+ "arms": {
+  "haru_title": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    96,
+    74,
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, black hair, very long hair, straight hair, hime cut, blunt bangs, single braid, side braid, hair tie, grey eyes, tareme, star-shaped pupils, sparkling eyes, serafuku, white shirt, long sleeves, blue sailor collar, light blue neckerchief, blue skirt, pleated skirt, holding notebook to chest with both hands, light blue notebook, spiral notebook, head tilt, gentle smile, closed mouth, blush, shiny hair, game cg, official art, cowboy shot, standing, facing viewer, looking at viewer, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, (blue hair:1.2), multicolored hair, twin braids, thick braid, pink notebook, black notebook",
+   "desc": "하루 타이틀 포즈: 수첩을 품에 안고 살짝 고개를 기울임"
+  },
+  "yeoreum_title": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    66,
+    77,
+    88
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, brown hair, chestnut hair, high ponytail, long hair, swept bangs, x hair ornament, hairclip, orange scrunchie, brown eyes, round eyes, thick eyebrows, (tan:0.4), light blush, school uniform, white shirt, collared shirt, dark red neck ribbon, open jacket, white track jacket, green stripes, green plaid skirt, pleated skirt, waving, hand up, other hand on hip, smile, open mouth, blush, shiny hair, game cg, official art, cowboy shot, standing, facing viewer, looking at viewer, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin tails, low ponytail, blonde hair, red hair, dark skin, dark-skinned female",
+   "desc": "여름 타이틀 포즈: 한 손을 들어 흔들고 한 손은 허리에"
+  },
+  "gaeul_title": {
+   "model": "wai",
+   "wh": [
+    832,
+    1216
+   ],
+   "steps": 28,
+   "cfg": 6.0,
+   "sampler": "euler_ancestral",
+   "scheduler": "normal",
+   "seeds": [
+    55,
+    66,
+    11
+   ],
+   "loras": [
+    [
+     "Eyes_for_Illustrious_Lora_Perfect_anime_eyes.safetensors",
+     0.6,
+     0.6
+    ]
+   ],
+   "face": {
+    "denoise": 0.35
+   },
+   "pos": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, newest, general, 1girl, solo, original, grey hair, light purple hair, long hair, single braid, braid over shoulder, swept bangs, half-closed eyes, sleepy eyes, purple eyes, mole under eye, school uniform, oversized cardigan, cream cardigan, sleeves past fingers, yellow neck ribbon, green blazer, green plaid skirt, pleated skirt, hands together near chin, sleeves past fingers, head tilt, gentle smile, closed mouth, light blush, shiny hair, game cg, official art, cowboy shot, standing, facing viewer, looking at viewer, soft shading, detailed eyes, simple background, grey background",
+   "neg": "bad quality, worst quality, worst detail, sketch, censor, nsfw, lowres, bad anatomy, bad hands, extra fingers, text, watermark, signature, multiple views, border, chibi, loli, child, glasses, messy hair, floating hair, hair strand, ahoge, antenna hair, wind, wavy hair, hair spread out, hair flaps, twin braids, short hair, white hair, pink hair, open eyes wide",
+   "desc": "가을 타이틀 포즈: 소매 속 두 손을 턱 아래에 모으고 옅게 웃음"
+  }
+ }
+}

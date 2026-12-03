@@ -1,0 +1,103 @@
+{
+ "round": "cg_true_v8",
+ "seed": 11,
+ "out": "records/cg/v8/anima",
+ "arms": {
+  "a_wake": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, pov, from below, looking down at viewer, hospital ceiling, morning light, tears of joy, smile, upper body. Point of view of a patient lying in a hospital bed and looking up at the white ceiling. Three girls lean over the bed and look down at the viewer with tears of joy and gentle smiles. All three heads are fully inside the picture, with ceiling visible above them; no hands are visible. Left: Gaeul: long soft pale lavender-grey hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed purple eyes, no hairclip, wearing an oversized cream cardigan with sleeves covering her hands over a white shirt with a yellow ribbon. Center, slightly closer: Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her right cheek, round blue eyes, wearing a white long-sleeved sailor uniform with a navy collar and a light blue neckerchief. Right: Yeoreum: chestnut brown hair in a high ponytail tied with an orange scrunchie, a small yellow X-shaped hairclip in her side-swept bangs, brown eyes, thick eyebrows, wearing a white track jacket with green stripes open over a white shirt with a dark red neck ribbon. Clean anime lineart, flat two-tone cel shading.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame"
+  },
+  "a_together": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, standing side by side, behind counter, lost and found room, evening, upper body, looking at viewer. Inside a small lost-and-found room of an old school with wooden shelves of cardboard boxes, three girls stand side by side behind a long wooden reception counter, looking at the viewer with determined faces. Three paper forms and one old photograph lie flat on the counter in front of them. Their arms are lowered and their hands are hidden behind the counter. Left: Yeoreum: chestnut brown hair in a high ponytail tied with an orange scrunchie, a small yellow X-shaped hairclip in her side-swept bangs, brown eyes, thick eyebrows, wearing a white track jacket with green stripes open over a white shirt with a dark red neck ribbon. Center: Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her right cheek, round blue eyes, wearing a white long-sleeved sailor uniform with a navy collar and a light blue neckerchief. Right: Gaeul: long soft pale lavender-grey hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed purple eyes, no hairclip, wearing an oversized cream cardigan with sleeves covering her hands over a white shirt with a yellow ribbon. Warm evening sunlight through the window. Clean anime lineart, flat two-tone cel shading.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame"
+  },
+  "a_name": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, night, snow, lost and found room, tears, smile, upper body, looking at viewer, duffel coat, scarf. On a snowy night in a dark lost-and-found room lit by moonlight from the window, three girls in navy duffel coats face the viewer. In the center front, larger: Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her right cheek, round blue eyes, with a white scarf, both hands clasped together at her chest, tears in her eyes, calling out a name with a trembling smile. Behind her on the left: Yeoreum: chestnut brown hair in a high ponytail tied with an orange scrunchie, a small yellow X-shaped hairclip in her side-swept bangs, brown eyes, thick eyebrows, with an orange scarf, crying and smiling. Behind her on the right: Gaeul: long soft pale lavender-grey hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed purple eyes, no hairclip, with a lavender scarf, smiling softly with tears. Their arms are down. Clean anime lineart, flat two-tone cel shading.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame"
+  },
+  "a_photo": {
+   "model": "anima",
+   "wh": [
+    1344,
+    768
+   ],
+   "steps": 35,
+   "cfg": 4.5,
+   "sampler": "er_sde",
+   "scheduler": "simple",
+   "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "face": {
+    "denoise": 0.3
+   },
+   "pos": "masterpiece, best quality, safe, highres, newest, year 2025, original, anime screenshot, game cg, 3girls, 1boy, summer festival, night, paper lanterns, group photo, laughing, boy from behind, cowboy shot. A summer night festival lit by rows of paper lanterns. A boy in a white short-sleeved shirt stands in the center with his back to the viewer, his face never visible. Three girls crowd around him for a photo, laughing and blushing at the camera: on his left, Yeoreum: chestnut brown hair in a high ponytail tied with an orange scrunchie, a small yellow X-shaped hairclip in her side-swept bangs, brown eyes, thick eyebrows, in a white short-sleeved shirt with a dark red ribbon, hugging his arm and making a peace sign; on his right, Haru: long straight jet-black hair to her waist, blunt straight-cut bangs, one thin braid beside her right cheek, round blue eyes, in a white short-sleeved sailor uniform with a navy collar, holding his sleeve; peeking over his shoulder from behind, Gaeul: long soft pale lavender-grey hair whose long side bangs cover her right eye, one loose braid over her left shoulder, sleepy half-closed purple eyes, no hairclip, in a cream cardigan. Clean anime lineart, flat two-tone cel shading.",
+   "neg": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, signature, watermark, text, letters, border, frame, bad hands, extra fingers, extra arms, nsfw, glasses, realistic, 3d, cropped head, out of frame, boy's face, text, sign, kanji"
+  }
+ }
+}
