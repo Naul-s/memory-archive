@@ -1,103 +1,125 @@
 <div align="center">
 
-# 🏷️ Chueok Bogwanham — *The Memory Archive*
+# 추억 보관함
 
-**A story that begins at a lost-and-found nobody ever visits, on the first floor of the old school building**
+*The Memory Archive*
 
-Pixel-art school romance visual novel · an emotional ending with a twist
+The lost-and-found at the end of the old building's first floor, where nobody ever comes back for anything.<br>
+In this whole school, only three people can see you.
 
-[한국어](README.md) · **English**
+<sub>Pixel-art school romance visual novel · Unity 6 + Ink · coming to PC (Steam)</sub>
 
-![Unity](https://img.shields.io/badge/Unity-6000.6-black?logo=unity)
-![Ink](https://img.shields.io/badge/Script-Ink-5b4a8b)
-![C#](https://img.shields.io/badge/C%23-URP%202D-239120?logo=csharp)
-![Python](https://img.shields.io/badge/Art%20pipeline-Python-3776AB?logo=python&logoColor=white)
-![Platform](https://img.shields.io/badge/Target-PC%20(Steam)-1b2838?logo=steam)
-![Status](https://img.shields.io/badge/Status-In%20development-orange)
+[한국어](README.md) · English
 
 </div>
 
----
+<br>
 
-## 📖 About
+## The story
 
-Spring. The lost-and-found room on the first floor of the old building. In this whole school, only three people can see you.
-Three girls who have each lost something, one cat, and a year of seasons.
-As you help them find what they lost, what *you* lost slowly comes into view.
+One school year, from spring to winter. You've just been put in charge of the lost-and-found, and you end up searching alongside three people who have each lost something.
 
-| | Name | In a line |
-|:-:|---|---|
-| 🌸 | **Haru Mizuki** | An exchange student from a sister school in Japan, learning Korean one vocabulary card at a time |
-| ☀️ | **Kang Yeoreum** | Class president and track athlete. Always the first to reach out |
-| 🍂 | **Baek Gaeul** | Third-year head of the library committee. Jokes with a straight face and keeps a handwritten diary every day |
-| 🐈 | **Bori** | A stray cat living in the old building |
+Their names come from the seasons.
 
-> ⚠️ Spoiler warning: the Ink script in `game/Assets/Resources/Story/` contains the story's endings.
+| Season | Name | |
+|---|---|---|
+| Spring | Haru Mizuki | Exchange student from a sister school in Japan. Learns Korean by making vocab cards. Hates phone calls, because you can't see faces |
+| Summer | Kang Yeoreum | Class president, runs the 400m. Remembers everyone's name. Can't stand eating alone |
+| Autumn | Baek Gaeul | Third-year, heads the library committee. Tells jokes with such a straight face nobody notices. Keeps a handwritten diary every day |
+| | Bori | A stray cat who lives in the old building |
 
-The game itself is written in Korean (with Japanese lines for Haru).
+The game is written in Korean, with Japanese lines for Haru.
 
-## ✨ Features
+## How it plays
 
-- **Choices that never pick a person.** You choose *how* to treat someone, not *who* to go to. Afternoon scenes and routes branch on their own, based on the feelings you've built up.
-- **Listening.** Haru's Japanese appears only as you hear it at first. As the story goes on, the words you've learned start showing their meaning one by one.
-- **Handing back.** Returning a found item at the right moment changes how a route ends.
-- **Flow map.** See every fork at a glance, and go back to a past fork to walk a different path.
-- **10 endings.** Three endings per route, plus one true ending.
-- **640×360 pixel canvas**, scaled only by whole numbers (×3 FHD, ×4 QHD, ×6 4K) so pixels never blur.
+**You never choose who to go to.** Choices only ask how you treat the person in front of you. What builds up from that decides who you meet after school, and whose story you follow from autumn on. Some choices change which scene comes next.
 
-## 🗂️ Repository layout
+**Haru's words show up only as you hear them at first.** Words you've learned in the story start showing their meaning one at a time. In the script it looks like this:
 
-```
-game/        Unity project
-  Assets/Scripts/          Runtime (C#), editor tools, EditMode & PlayMode tests
-  Assets/Resources/Story/  Ink script and data (vocabulary, lost items, character notebook)
-art/         Pixel-art pipeline (Python/Node): generation recipes, cleanup, palettes, CG fixes
-tools/       Audio processing and dialogue QA tools
+```ink
+haru: 너는, 여기 <ja>[[とうばん=당번=touban]]</ja>. 그럼…… 당번. 불러요.
 ```
 
-> ⚠️ **Art, audio and font files and the design docs are not included in this repository.** Only code and script are public.
-> Without the assets, backgrounds, characters and CGs show up as labeled solid boxes (the game still plays through).
+If you haven't learned `touban` yet, the screen shows 「とうばん」. Once you have, it shows 「당번」 (*the one on duty*). Learned words collect in a vocab notebook.
 
-## 🛠️ Tech stack
+**Found items need the right moment.** The same item can lead to a different scene depending on when, and to whom, you hold it out.
 
-| Area | Used |
-|---|---|
-| Engine | Unity 6000.6.8f1, 2D URP |
-| Script | [Ink](https://github.com/inkle/ink) + ink-unity-integration |
-| UI | Built in code (`Game` component), single scene (`Main.unity`) |
-| Tests | Unity Test Framework (EditMode, including checks for word keys and item IDs in the script; PlayMode) |
-| Art | ComfyUI (local) illustration → PixelLab pixel conversion → palette and outline cleanup in Python |
-| Fonts | Mulmaru, Galmuri (SIL OFL) |
+```ink
+* [수첩을 내민다 #give:wordbook_haru]
+* [파란 우산을 내민다 #give:umbrella_blue]
+```
 
-## 🚀 Opening the project
+**You can go back to a fork you've passed.** The flow map lets you replay from the start of the rainy season, the start of summer, and the fork at the end of summer.
 
-1. Install Unity **6000.6.8f1**.
-2. Open the `game/` folder as a project in Unity Hub. Packages (including ink-unity-integration) download automatically.
-3. Open `Assets/Scenes/Main.unity` and press Play.
+| Ch. | Season | |
+|---|---|---|
+| 1 | Spring | Together |
+| 2 | Rainy season | Together |
+| 3 | Summer | Together |
+| 4 | Autumn | One person's story |
+| 5 | Winter | One person's story |
 
-Command-line tests (from the repository root):
+There are ten endings: three for each person, and one more.
+
+## The screen
+
+The game renders at 640×360 and only scales by whole numbers: ×3 at FHD, ×4 at QHD, ×6 at 4K, so pixels never blur. Text uses a 12px pixel font, and characters are drawn at about 100×140px and shown at ×2.
+
+The UI isn't laid out in the editor. The `Game` component builds it in code, and there is only one scene file, `Main.unity`.
+
+## The repository
+
+```
+game/Assets/Scripts/
+  Core/        state, saves, script parsing, flow map, ending checks
+  Runtime/     screens, dialogue box, staging, weather, audio
+  Editor/      asset import rules, screen capture, auto-play
+  Tests/       EditMode tests (including word-key and item-ID checks on the script)
+  PlayTests/   PlayMode tests
+game/Assets/Resources/Story/
+               about 13,000 lines of Ink, plus vocab, lost-item and character-notebook JSON
+art/
+  pipeline/    generation recipes, pixel cleanup, palette snapping
+  cg/          local fixes for CGs
+  core/        lint and outline engine (Node)
+tools/
+  audio/       sound effect and ambience processing
+  qa/          dialogue checks
+```
+
+Art, audio and fonts are not in this repository. Open it as is and you'll see labeled solid boxes where backgrounds and characters should be, but the game still plays from start to finish.
+
+## Opening it
+
+Open the `game/` folder in Unity 6000.6.8f1. Packages, including ink-unity-integration, download on first open. Open `Assets/Scenes/Main.unity` and press Play.
+
+Run tests from the repository root:
 
 ```powershell
 Unity.exe -batchmode -projectPath game -runTests -testPlatform EditMode -testResults Logs/tests.xml
 ```
 
-## 🎨 Art pipeline
+EditMode tests also run after every script edit. They catch word keys and item IDs that don't exist.
 
-Character art and CGs start from external AI tools and are finished in code.
+## How the art is made
 
-1. **Source illustration**: local ComfyUI (only models whose outputs allow commercial use)
-2. **Pixel conversion**: PixelLab
-3. **Cleanup**: `art/pipeline/pixclean.py` and friends remove stray pixels, snap to the palette, and add a 1px outline
-4. **Local fixes**: approved art stays locked; only the flawed part is masked and redrawn (`art/cg/repaint_local.py`)
+Character and CG sketches are drawn with a local ComfyUI, using only models whose outputs may be used commercially. PixelLab turns them into pixels, and scripts in `art/` do the finishing: removing stray pixels, snapping to the palette, adding a 1px outline.
 
-> The release build will disclose its use of AI-generated content, as Steam requires.
+Once a picture is picked, it isn't re-rolled. If an arm looks wrong or a face looks like someone else, only that part is masked, redrawn, and brought back to the original palette (`art/cg/repaint_local.py`). Expressions are made as separate face pieces and reused across every outfit.
 
-## 🤝 How it's made
+The release build will disclose its use of AI-generated content, as Steam requires.
 
-A solo project built with AI: a human handles planning and feedback, while [Claude Code](https://claude.com/claude-code) drafts the design, writes the scenario, and does the code and art work.
-The design docs, working rules and agent/skill definitions are kept private because they are full of spoilers.
+## How it's made
 
-## 📄 License
+This is a solo project. A person sets the direction, looks at the results and says what to fix. Design drafts, script, code and art work are done together with [Claude Code](https://claude.com/claude-code).
 
-All rights reserved. The code and script in this repository are public for viewing only; copying, redistribution or commercial use requires permission.
-Sources and licenses for the fonts and audio are listed in credit files inside each asset folder (private, along with the assets).
+## Credits
+
+- Fonts: [Mulmaru](https://github.com/mushsooni/mulmaru) (Mushsooni), [Galmuri](https://github.com/quiple/galmuri) (quiple), both SIL OFL 1.1
+- Script engine: [Ink](https://github.com/inkle/ink) (inkle)
+- Music: Kevin MacLeod ([incompetech.com](https://incompetech.com), CC BY 4.0), Roskovair (CC0)
+- Sound effects: [Kenney](https://kenney.nl) (CC0), Wikimedia Commons (CC0)
+
+## License
+
+All rights reserved. The code and script are public to read. Please ask before copying, redistributing or using them commercially.
